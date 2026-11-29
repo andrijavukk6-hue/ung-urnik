@@ -1,0 +1,1561 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UNG Rapla Sync//urnik.ung.si//SL
+X-WR-CALNAME:UNG Urnik
+X-WR-TIMEZONE:Europe/Ljubljana
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 17. 11. 26 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:
+ #ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaRes
+ ources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20261117T090000
+DTEND;TZID=Europe/Ljubljana:20261117T100000
+DTSTAMP:20261129T141247Z
+UID:1d6acb1c143a14ff316c8cf0@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:14:00 -16:00Analiza II\, VCreated at 4. 11. 26 09:14\, Last chang
+ ed 4. 11. 26 09:17to 17. 11. 26 14:00-16:00Vajeeventname:Analiza IItitleno
+ te:Color:#33cc00Rapla Id:e62058d5-20d2-415d-955b-580cb04437beReserved by:m
+ arjanaResources:FAF1 - 2. letnik | Amfiteaterska\, AJDPersons:Bellini Emil
+ io
+DTSTART;TZID=Europe/Ljubljana:20261117T140000
+DTEND;TZID=Europe/Ljubljana:20261117T160000
+DTSTAMP:20261129T141247Z
+UID:aafd9184fea12e1fa904d524@urnik.ung.si
+DESCRIPTION:14:00 -16:00 | Analiza II\, V | Vaje | Analiza II | #33cc00 |
+  Rapla Id: | e62058d5-20d2-415d-955b-580cb04437be | Reserved by: | marjana
+  | Resources: | FAF1 - 2. letnik | Amfiteaterska\, AJD | Persons: | Bellin
+ i Emilio | Bellini Emilio | FAF1 - 2. letnik | Amfiteaterska\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -11:30Analiza II\, PCreated at 4. 11. 26 09:15\, Last chang
+ ed 4. 11. 26 09:15sr 18. 11. 26 09:30-11:30Predavanjeeventname:Analiza IIt
+ itlenote:Color:#33cc00Rapla Id:e8663168-c27d-44a0-bb7b-8fb6b016cb81Reserve
+ d by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPersons:Bordbar Hashem
+DTSTART;TZID=Europe/Ljubljana:20261118T093000
+DTEND;TZID=Europe/Ljubljana:20261118T113000
+DTSTAMP:20261129T141247Z
+UID:e09b3315015e85321b8666cd@urnik.ung.si
+DESCRIPTION:09:30 -11:30 | Analiza II\, P | Predavanje | Analiza II | #33
+ cc00 | Rapla Id: | e8663168-c27d-44a0-bb7b-8fb6b016cb81 | Reserved by: | m
+ arjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Persons: | Bordbar Has
+ hem | Bordbar Hashem | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -15:30Analiza II\, VCreated at 4. 11. 26 09:14\, Last chang
+ ed 4. 11. 26 09:17če 19. 11. 26 13:30-15:30Vajeeventname:Analiza IItitlen
+ ote:Color:#33cc00Rapla Id:e8cc7727-c639-4d0a-928f-6638b67ca5fdReserved by:
+ marjanaResources:FAF1 - 2. letnik | P4\, AJDPersons:Bellini Emilio
+DTSTART;TZID=Europe/Ljubljana:20261119T133000
+DTEND;TZID=Europe/Ljubljana:20261119T153000
+DTSTAMP:20261129T141247Z
+UID:41c133ff740477d84bea000a@urnik.ung.si
+DESCRIPTION:13:30 -15:30 | Analiza II\, V | Vaje | Analiza II | #33cc00 |
+  Rapla Id: | e8cc7727-c639-4d0a-928f-6638b67ca5fd | Reserved by: | marjana
+  | Resources: | FAF1 - 2. letnik | P4\, AJD | Persons: | Bellini Emilio | 
+ Bellini Emilio | FAF1 - 2. letnik | P4\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -11:30Analiza II\, P+VCreated at 15. 05. 26 09:28\, Last ch
+ anged 4. 11. 26 09:14pe 20. 11. 26 09:30-11:30Predavanja + Vajeeventname:A
+ naliza IItitlenote:Color:#33cc00Rapla Id:e3e491c0-628d-4581-bbad-5038edec8
+ d07Reserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPersons:Bordbar
+  Hashem
+DTSTART;TZID=Europe/Ljubljana:20261120T093000
+DTEND;TZID=Europe/Ljubljana:20261120T113000
+DTSTAMP:20261129T141247Z
+UID:ae0c86a53fe6f63cfe47d104@urnik.ung.si
+DESCRIPTION:09:30 -11:30 | Analiza II\, P+V | Predavanja + Vaje | Analiza
+  II | #33cc00 | Rapla Id: | e3e491c0-628d-4581-bbad-5038edec8d07 | Reserve
+ d by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Persons: | Bo
+ rdbar Hashem | Bordbar Hashem | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -13:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
+ st changed 20. 10. 26 12:24to 24. 11. 26 09:00-13:00Predavanja + Vajeevent
+ name:Elektrodinamikatitlenote:Color:#ffff00Rapla Id:eafe5109-e05d-4dfc-b84
+ 2-e3b1af02d449Reserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPers
+ ons:Ressel Barbara | Xotta Francesco
+DTSTART;TZID=Europe/Ljubljana:20261124T090000
+DTEND;TZID=Europe/Ljubljana:20261124T130000
+DTSTAMP:20261129T141247Z
+UID:0338cd9c1df3125d4dbd23b0@urnik.ung.si
+DESCRIPTION:09:00 -13:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
+ ektrodinamika | #ffff00 | Rapla Id: | eafe5109-e05d-4dfc-b842-e3b1af02d449
+  | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Per
+ sons: | Ressel Barbara | Xotta Francesco | Ressel Barbara | Xotta Francesc
+ o | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11:30 -15:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
+ 49\, Last changed 5. 10. 26 14:59sr 25. 11. 26 11:30-15:30Predavanja + Vaj
+ eeventname:Matematična fizika IItitlenote:Color:#ff9900Rapla Id:ef1a4b65-
+ 539e-4f07-9455-6a18f4f310beReserved by:marjanaResources:FAF1 - 2. letnik |
+  P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20261125T113000
+DTEND;TZID=Europe/Ljubljana:20261125T153000
+DTSTAMP:20261129T141247Z
+UID:16add46779db09f99eb95a4a@urnik.ung.si
+DESCRIPTION:11:30 -15:30 | Matematična fizika II\, P+V | Predavanja + Va
+ je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
+ 5-6a18f4f310be | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Vorobyev Sergey | Chahed Firas | Vorobyev Sergey | C
+ hahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11:30 -15:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
+ 49\, Last changed 5. 10. 26 14:59po 30. 11. 26 11:30-15:30Predavanja + Vaj
+ eeventname:Matematična fizika IItitlenote:Color:#ff9900Rapla Id:ef1a4b65-
+ 539e-4f07-9455-6a18f4f310beReserved by:marjanaResources:FAF1 - 2. letnik |
+  P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20261130T113000
+DTEND;TZID=Europe/Ljubljana:20261130T153000
+DTSTAMP:20261129T141247Z
+UID:9de2ed1420e1a9e17f39ce18@urnik.ung.si
+DESCRIPTION:11:30 -15:30 | Matematična fizika II\, P+V | Predavanja + Va
+ je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
+ 5-6a18f4f310be | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Vorobyev Sergey | Chahed Firas | Vorobyev Sergey | C
+ hahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 1. 12. 26 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:#
+ ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaReso
+ urces:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20261201T090000
+DTEND;TZID=Europe/Ljubljana:20261201T100000
+DTSTAMP:20261129T141247Z
+UID:ada3fd54eeba49958f139c5d@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -14:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
+ st changed 1. 10. 26 13:24to 1. 12. 26 10:00-14:00Predavanja + Vajeeventna
+ me:Elektrodinamikatitlenote:Color:#ffff00Rapla Id:e28b5174-0f22-40c3-b2ea-
+ 78a5b83adb11Reserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPerson
+ s:Ressel Barbara | Xotta Francesco
+DTSTART;TZID=Europe/Ljubljana:20261201T100000
+DTEND;TZID=Europe/Ljubljana:20261201T140000
+DTSTAMP:20261129T141247Z
+UID:09e39c4766da740650fb2908@urnik.ung.si
+DESCRIPTION:10:00 -14:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
+ ektrodinamika | #ffff00 | Rapla Id: | e28b5174-0f22-40c3-b2ea-78a5b83adb11
+  | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Per
+ sons: | Ressel Barbara | Xotta Francesco | Ressel Barbara | Xotta Francesc
+ o | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11:30 -15:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
+ 49\, Last changed 5. 10. 26 14:59sr 2. 12. 26 11:30-15:30Predavanja + Vaje
+ eventname:Matematična fizika IItitlenote:Color:#ff9900Rapla Id:ef1a4b65-5
+ 39e-4f07-9455-6a18f4f310beReserved by:marjanaResources:FAF1 - 2. letnik | 
+ P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20261202T113000
+DTEND;TZID=Europe/Ljubljana:20261202T153000
+DTSTAMP:20261129T141247Z
+UID:01f5727a8e1d98432526b7e6@urnik.ung.si
+DESCRIPTION:11:30 -15:30 | Matematična fizika II\, P+V | Predavanja + Va
+ je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
+ 5-6a18f4f310be | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Vorobyev Sergey | Chahed Firas | Vorobyev Sergey | C
+ hahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -13:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
+ st changed 20. 10. 26 12:24to 8. 12. 26 09:00-13:00Predavanja + Vajeeventn
+ ame:Elektrodinamikatitlenote:Color:#ffff00Rapla Id:e31f74f7-32d4-4ffb-94f5
+ -e44aef2ed40eReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPerso
+ ns:Ressel Barbara | Xotta Francesco
+DTSTART;TZID=Europe/Ljubljana:20261208T090000
+DTEND;TZID=Europe/Ljubljana:20261208T130000
+DTSTAMP:20261129T141247Z
+UID:f85493178b2e343142a578da@urnik.ung.si
+DESCRIPTION:09:00 -13:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
+ ektrodinamika | #ffff00 | Rapla Id: | e31f74f7-32d4-4ffb-94f5-e44aef2ed40e
+  | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Per
+ sons: | Ressel Barbara | Xotta Francesco | Ressel Barbara | Xotta Francesc
+ o | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11:30 -15:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
+ 49\, Last changed 5. 10. 26 14:59po 14. 12. 26 11:30-15:30Predavanja + Vaj
+ eeventname:Matematična fizika IItitlenote:Color:#ff9900Rapla Id:ef1a4b65-
+ 539e-4f07-9455-6a18f4f310beReserved by:marjanaResources:FAF1 - 2. letnik |
+  P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20261214T113000
+DTEND;TZID=Europe/Ljubljana:20261214T153000
+DTSTAMP:20261129T141247Z
+UID:1d23dcb1feb552c02e7d98f3@urnik.ung.si
+DESCRIPTION:11:30 -15:30 | Matematična fizika II\, P+V | Predavanja + Va
+ je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
+ 5-6a18f4f310be | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Vorobyev Sergey | Chahed Firas | Vorobyev Sergey | C
+ hahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 15. 12. 26 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:
+ #ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaRes
+ ources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20261215T090000
+DTEND;TZID=Europe/Ljubljana:20261215T100000
+DTSTAMP:20261129T141247Z
+UID:34adc20c42acc69bdbec448f@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -14:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
+ st changed 1. 10. 26 13:24to 15. 12. 26 10:00-14:00Predavanja + Vajeeventn
+ ame:Elektrodinamikatitlenote:Color:#ffff00Rapla Id:e16c54b5-99fa-4447-a438
+ -1d733fd75f47Reserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPerso
+ ns:Ressel Barbara | Xotta Francesco
+DTSTART;TZID=Europe/Ljubljana:20261215T100000
+DTEND;TZID=Europe/Ljubljana:20261215T140000
+DTSTAMP:20261129T141247Z
+UID:075c1dc326f5c6c219c72ff8@urnik.ung.si
+DESCRIPTION:10:00 -14:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
+ ektrodinamika | #ffff00 | Rapla Id: | e16c54b5-99fa-4447-a438-1d733fd75f47
+  | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Per
+ sons: | Ressel Barbara | Xotta Francesco | Ressel Barbara | Xotta Francesc
+ o | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -13:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
+ st changed 20. 10. 26 12:24to 22. 12. 26 09:00-13:00Predavanja + Vajeevent
+ name:Elektrodinamikatitlenote:Color:#ffff00Rapla Id:ef6eef80-8041-4285-bb2
+ a-347654fbf416Reserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPers
+ ons:Ressel Barbara | Xotta Francesco
+DTSTART;TZID=Europe/Ljubljana:20261222T090000
+DTEND;TZID=Europe/Ljubljana:20261222T130000
+DTSTAMP:20261129T141247Z
+UID:a7786385fa2a02ad2fba55cd@urnik.ung.si
+DESCRIPTION:09:00 -13:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
+ ektrodinamika | #ffff00 | Rapla Id: | ef6eef80-8041-4285-bb2a-347654fbf416
+  | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Per
+ sons: | Ressel Barbara | Xotta Francesco | Ressel Barbara | Xotta Francesc
+ o | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:08:00 -20:00PRAZNIKCreated at 13. 05. 26 11:45\, Last changed 13.
+  05. 26 11:45pe 25. 12. 26 08:00-20:00Eventeventname:PRAZNIKtitlenote:Colo
+ r:#ff0099Rapla Id:e1a66edd-9617-48df-a496-fc45930cecf4Reserved by:marjanaR
+ esources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20261225T080000
+DTEND;TZID=Europe/Ljubljana:20261225T200000
+DTSTAMP:20261129T141247Z
+UID:1d5ee608053bfab6e2f00785@urnik.ung.si
+DESCRIPTION:08:00 -20:00 | PRAZNIK | PRAZNIK | #ff0099 | Rapla Id: | e1a6
+ 6edd-9617-48df-a496-fc45930cecf4 | Reserved by: | marjana | Resources: | F
+ AF1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:08:00 -20:00PRAZNIKCreated at 13. 05. 26 11:40\, Last changed 13.
+  05. 26 11:41pe 1. 01. 27 08:00-20:00Eventeventname:PRAZNIKtitlenote:Color
+ :#ff3399Rapla Id:eea275ac-b943-4a7b-b742-5c9e7ea11ac1Reserved by:marjanaRe
+ sources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270101T080000
+DTEND;TZID=Europe/Ljubljana:20270101T200000
+DTSTAMP:20261129T141247Z
+UID:d0d0aef3540d5e96866c017e@urnik.ung.si
+DESCRIPTION:08:00 -20:00 | PRAZNIK | PRAZNIK | #ff3399 | Rapla Id: | eea2
+ 75ac-b943-4a7b-b742-5c9e7ea11ac1 | Reserved by: | marjana | Resources: | F
+ AF1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -13:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
+ st changed 20. 10. 26 12:25to 5. 01. 27 09:00-13:00Predavanja + Vajeeventn
+ ame:Elektrodinamikatitlenote:Color:#ffff00Rapla Id:e683dc90-f053-496f-9592
+ -65861987b27fReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPerso
+ ns:Ressel Barbara | Xotta Francesco
+DTSTART;TZID=Europe/Ljubljana:20270105T090000
+DTEND;TZID=Europe/Ljubljana:20270105T130000
+DTSTAMP:20261129T141247Z
+UID:25a58e2097573ce2fdb9e9e8@urnik.ung.si
+DESCRIPTION:09:00 -13:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
+ ektrodinamika | #ffff00 | Rapla Id: | e683dc90-f053-496f-9592-65861987b27f
+  | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Per
+ sons: | Ressel Barbara | Xotta Francesco | Ressel Barbara | Xotta Francesc
+ o | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 12. 01. 27 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:
+ #ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaRes
+ ources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270112T090000
+DTEND;TZID=Europe/Ljubljana:20270112T100000
+DTSTAMP:20261129T141247Z
+UID:070245b7d9e54c0f3c0db324@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -14:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
+ st changed 1. 10. 26 13:24to 12. 01. 27 10:00-14:00Predavanja + Vajeeventn
+ ame:Elektrodinamikatitlenote:Color:#ffff00Rapla Id:e5213aab-dc19-421f-8232
+ -6c04cf12041aReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPerso
+ ns:Ressel Barbara | Xotta Francesco
+DTSTART;TZID=Europe/Ljubljana:20270112T100000
+DTEND;TZID=Europe/Ljubljana:20270112T140000
+DTSTAMP:20261129T141247Z
+UID:29a681248619b4bd16f31ab8@urnik.ung.si
+DESCRIPTION:10:00 -14:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
+ ektrodinamika | #ffff00 | Rapla Id: | e5213aab-dc19-421f-8232-6c04cf12041a
+  | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Per
+ sons: | Ressel Barbara | Xotta Francesco | Ressel Barbara | Xotta Francesc
+ o | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11:30 -15:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
+ 49\, Last changed 22. 10. 26 14:11po 18. 01. 27 11:30-15:30Predavanja + Va
+ jeeventname:Matematična fizika IItitlenote:Color:#ff9933Rapla Id:e42f85e4
+ -8f9d-49e4-9a4e-33aa555f8e4cReserved by:marjanaResources:FAF1 - 2. letnik 
+ | P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270118T113000
+DTEND;TZID=Europe/Ljubljana:20270118T153000
+DTSTAMP:20261129T141247Z
+UID:9fec862dcea4daccbb5556a9@urnik.ung.si
+DESCRIPTION:11:30 -15:30 | Matematična fizika II\, P+V | Predavanja + Va
+ je | Matematična fizika II | #ff9933 | Rapla Id: | e42f85e4-8f9d-49e4-9a4
+ e-33aa555f8e4c | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Vorobyev Sergey | Chahed Firas | Vorobyev Sergey | C
+ hahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -11:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
+ st changed 20. 10. 26 12:25to 19. 01. 27 09:00-11:00Predavanja + Vajeevent
+ name:Elektrodinamikatitlenote:Color:#ffff00Rapla Id:e8b8b582-ddd0-4890-acc
+ 2-52ab8249195cReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPers
+ ons:Ressel Barbara | Xotta Francesco
+DTSTART;TZID=Europe/Ljubljana:20270119T090000
+DTEND;TZID=Europe/Ljubljana:20270119T110000
+DTSTAMP:20261129T141247Z
+UID:fa49791ea7183b66f0cd048b@urnik.ung.si
+DESCRIPTION:09:00 -11:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
+ ektrodinamika | #ffff00 | Rapla Id: | e8b8b582-ddd0-4890-acc2-52ab8249195c
+  | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | Per
+ sons: | Ressel Barbara | Xotta Francesco | Ressel Barbara | Xotta Francesc
+ o | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:08:00 -09:00Konec (zadnji dan zimskega semestra)Created at 13. 05
+ . 26 11:26\, Last changed 13. 05. 26 14:51pe 22. 01. 27 08:00-09:00Eventev
+ entname:Konec (zadnji dan zimskega semestra)titlenote:Color:#ccccccRapla I
+ d:eed511e1-c0c6-4ded-8065-8d58318ba458Reserved by:marjanaResources:FAF1 - 
+ 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270122T080000
+DTEND;TZID=Europe/Ljubljana:20270122T090000
+DTSTAMP:20261129T141247Z
+UID:13f4dcdb90fd6a8e20bdaf2a@urnik.ung.si
+DESCRIPTION:08:00 -09:00 | Konec (zadnji dan zimskega semestra) | Konec (
+ zadnji dan zimskega semestra) | #cccccc | Rapla Id: | eed511e1-c0c6-4ded-8
+ 065-8d58318ba458 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik 
+ | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 16. 02. 27 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:
+ #ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaRes
+ ources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270216T090000
+DTEND;TZID=Europe/Ljubljana:20270216T100000
+DTSTAMP:20261129T141247Z
+UID:68cf46f4e51c50aaa7edb8ee@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -13:00Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 16. 02. 27 10:00-13:00Preda
+ vanja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ff
+ ccccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResour
+ ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270216T100000
+DTEND;TZID=Europe/Ljubljana:20270216T130000
+DTSTAMP:20261129T141247Z
+UID:658bd85640f202c73a17826c@urnik.ung.si
+DESCRIPTION:10:00 -13:00 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 18. 02. 27 09:30-12:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270218T093000
+DTEND;TZID=Europe/Ljubljana:20270218T123000
+DTSTAMP:20261129T141247Z
+UID:194eb6b488ae90d65dbb315f@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 23. 02. 27 09:30-12:30Preda
+ vanja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ff
+ ccccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResour
+ ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270223T093000
+DTEND;TZID=Europe/Ljubljana:20270223T123000
+DTSTAMP:20261129T141247Z
+UID:50e6b63dd02a2a6a969f08db@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 25. 02. 27 09:30-12:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270225T093000
+DTEND;TZID=Europe/Ljubljana:20270225T123000
+DTSTAMP:20261129T141247Z
+UID:a9bba9afd55bd93785fca611@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -16:00Splošna in anorganska kemija\, P+VCreated at 15. 05.
+  26 10:32\, Last changed 2. 11. 26 14:40če 25. 02. 27 13:00-16:00Predavan
+ ja + Vajeeventname:Splošna in anorganska kemijatitlenote:Color:#00ffffRap
+ la Id:ec896d3e-b2fc-4a4b-9843-590317adee1dReserved by:marjanaResources:FAF
+ 1 - 2. letnik | P3\, AJDPersons:Mavrič Andraž
+DTSTART;TZID=Europe/Ljubljana:20270225T130000
+DTEND;TZID=Europe/Ljubljana:20270225T160000
+DTSTAMP:20261129T141247Z
+UID:cf011b3f7204150dc1dd3b88@urnik.ung.si
+DESCRIPTION:13:00 -16:00 | Splošna in anorganska kemija\, P+V | Predavan
+ ja + Vaje | Splošna in anorganska kemija | #00ffff | Rapla Id: | ec896d3e
+ -b2fc-4a4b-9843-590317adee1d | Reserved by: | marjana | Resources: | FAF1 
+ - 2. letnik | P3\, AJD | Persons: | Mavrič Andraž | Mavrič Andraž | FA
+ F1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 2. 03. 27 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:#
+ ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaReso
+ urces:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270302T090000
+DTEND;TZID=Europe/Ljubljana:20270302T100000
+DTSTAMP:20261129T141247Z
+UID:512c1116127c054d7aa6f7ce@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -13:00Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 2. 03. 27 10:00-13:00Predav
+ anja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ffc
+ cccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResourc
+ es:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270302T100000
+DTEND;TZID=Europe/Ljubljana:20270302T130000
+DTSTAMP:20261129T141247Z
+UID:eb549f5203e529f4b78a4292@urnik.ung.si
+DESCRIPTION:10:00 -13:00 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 4. 03. 27 09:30-12:30Predavanja + Vajeevent
+ name:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-95
+ e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPer
+ sons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270304T093000
+DTEND;TZID=Europe/Ljubljana:20270304T123000
+DTSTAMP:20261129T141247Z
+UID:b4ce36e4cdfeb627b1121ffc@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 9. 03. 27 09:30-12:30Predav
+ anja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ffc
+ cccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResourc
+ es:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270309T093000
+DTEND;TZID=Europe/Ljubljana:20270309T123000
+DTSTAMP:20261129T141247Z
+UID:0f0d4dd2bd7653d57daf3b7b@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
+ 6 10:07\, Last changed 2. 11. 26 14:40sr 10. 03. 27 09:30-12:30Vajeeventna
+ me:Splošna in anorganska kemijatitlenote:Color:#00ccccRapla Id:ea76baa6-9
+ 1d6-4e57-ab69-44ec3f062b7fReserved by:marjanaResources:FAF1 - 2. letnik | 
+ P3\, AJDPersons:Danghyan Mark
+DTSTART;TZID=Europe/Ljubljana:20270310T093000
+DTEND;TZID=Europe/Ljubljana:20270310T123000
+DTSTAMP:20261129T141247Z
+UID:213cfaf447fd570b100b58ae@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
+ ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
+ -44ec3f062b7f | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P
+ 3\, AJD | Persons: | Danghyan Mark | Danghyan Mark | FAF1 - 2. letnik | P3
+ \, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -17:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 10. 03. 27 13:00-17:00Predavanja +
+  Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e5
+ 6f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. l
+ etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270310T130000
+DTEND;TZID=Europe/Ljubljana:20270310T170000
+DTSTAMP:20261129T141247Z
+UID:93578997a8b5d242df3ef548@urnik.ung.si
+DESCRIPTION:13:00 -17:00 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 11. 03. 27 09:30-12:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270311T093000
+DTEND;TZID=Europe/Ljubljana:20270311T123000
+DTSTAMP:20261129T141247Z
+UID:2e3c737ea476cbddc2ac4ec1@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 16. 03. 27 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:
+ #ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaRes
+ ources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270316T090000
+DTEND;TZID=Europe/Ljubljana:20270316T100000
+DTSTAMP:20261129T141247Z
+UID:614ac8cb8a3e88dfc9f06cf1@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -13:00Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 16. 03. 27 10:00-13:00Preda
+ vanja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ff
+ ccccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResour
+ ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270316T100000
+DTEND;TZID=Europe/Ljubljana:20270316T130000
+DTSTAMP:20261129T141247Z
+UID:a12dc4cbb030d4c39af9d46e@urnik.ung.si
+DESCRIPTION:10:00 -13:00 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
+ 6 10:07\, Last changed 2. 11. 26 14:40sr 17. 03. 27 09:30-12:30Vajeeventna
+ me:Splošna in anorganska kemijatitlenote:Color:#00ccccRapla Id:ea76baa6-9
+ 1d6-4e57-ab69-44ec3f062b7fReserved by:marjanaResources:FAF1 - 2. letnik | 
+ P3\, AJDPersons:Danghyan Mark
+DTSTART;TZID=Europe/Ljubljana:20270317T093000
+DTEND;TZID=Europe/Ljubljana:20270317T123000
+DTSTAMP:20261129T141247Z
+UID:b71ea3a8d5e3fcf6ab4e0cf0@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
+ ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
+ -44ec3f062b7f | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P
+ 3\, AJD | Persons: | Danghyan Mark | Danghyan Mark | FAF1 - 2. letnik | P3
+ \, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -14:00OKROGLA MIZACreated at 17. 11. 26 10:25\, Last change
+ d 17. 11. 26 10:25sr 17. 03. 27 13:00-14:00Eventeventname:OKROGLA MIZAtitl
+ enote:Color:#ff0099Rapla Id:e5d5752b-b64d-43fc-9487-3923a024b0b3Reserved b
+ y:marjanaResources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270317T130000
+DTEND;TZID=Europe/Ljubljana:20270317T140000
+DTSTAMP:20261129T141247Z
+UID:dbf5547073f32fe1d3db18b2@urnik.ung.si
+DESCRIPTION:13:00 -14:00 | OKROGLA MIZA | OKROGLA MIZA | #ff0099 | Rapla 
+ Id: | e5d5752b-b64d-43fc-9487-3923a024b0b3 | Reserved by: | marjana | Reso
+ urces: | FAF1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:14:00 -18:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 17. 03. 27 14:00-18:00Predavanja +
+  Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e5
+ 6f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. l
+ etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270317T140000
+DTEND;TZID=Europe/Ljubljana:20270317T180000
+DTSTAMP:20261129T141247Z
+UID:c1ea5c85c96a97ef477f1aa2@urnik.ung.si
+DESCRIPTION:14:00 -18:00 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 18. 03. 27 09:30-12:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270318T093000
+DTEND;TZID=Europe/Ljubljana:20270318T123000
+DTSTAMP:20261129T141247Z
+UID:012a9bf6dce44a42f2d61450@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 23. 03. 27 09:30-12:30Preda
+ vanja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ff
+ ccccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResour
+ ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270323T093000
+DTEND;TZID=Europe/Ljubljana:20270323T123000
+DTSTAMP:20261129T141247Z
+UID:f5c12d81fcbce137a217ae13@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
+ 6 10:07\, Last changed 2. 11. 26 14:40sr 24. 03. 27 09:30-12:30Vajeeventna
+ me:Splošna in anorganska kemijatitlenote:Color:#00ccccRapla Id:ea76baa6-9
+ 1d6-4e57-ab69-44ec3f062b7fReserved by:marjanaResources:FAF1 - 2. letnik | 
+ P3\, AJDPersons:Danghyan Mark
+DTSTART;TZID=Europe/Ljubljana:20270324T093000
+DTEND;TZID=Europe/Ljubljana:20270324T123000
+DTSTAMP:20261129T141247Z
+UID:b9dac92a4dfe54d7638f6793@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
+ ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
+ -44ec3f062b7f | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P
+ 3\, AJD | Persons: | Danghyan Mark | Danghyan Mark | FAF1 - 2. letnik | P3
+ \, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -17:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 24. 03. 27 13:00-17:00Predavanja +
+  Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e5
+ 6f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. l
+ etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270324T130000
+DTEND;TZID=Europe/Ljubljana:20270324T170000
+DTSTAMP:20261129T141247Z
+UID:44492e39b8e2351fd8448594@urnik.ung.si
+DESCRIPTION:13:00 -17:00 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 25. 03. 27 09:30-12:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270325T093000
+DTEND;TZID=Europe/Ljubljana:20270325T123000
+DTSTAMP:20261129T141247Z
+UID:62030ea9b40bda7c86d14d57@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -15:00Splošna in anorganska kemija\, P+VCreated at 15. 05.
+  26 10:32\, Last changed 2. 11. 26 14:40če 25. 03. 27 13:00-15:00Predavan
+ ja + Vajeeventname:Splošna in anorganska kemijatitlenote:Color:#00ffffRap
+ la Id:ec896d3e-b2fc-4a4b-9843-590317adee1dReserved by:marjanaResources:FAF
+ 1 - 2. letnik | P3\, AJDPersons:Mavrič Andraž
+DTSTART;TZID=Europe/Ljubljana:20270325T130000
+DTEND;TZID=Europe/Ljubljana:20270325T150000
+DTSTAMP:20261129T141247Z
+UID:3d62c93b6ceed5ab2949d7db@urnik.ung.si
+DESCRIPTION:13:00 -15:00 | Splošna in anorganska kemija\, P+V | Predavan
+ ja + Vaje | Splošna in anorganska kemija | #00ffff | Rapla Id: | ec896d3e
+ -b2fc-4a4b-9843-590317adee1d | Reserved by: | marjana | Resources: | FAF1 
+ - 2. letnik | P3\, AJD | Persons: | Mavrič Andraž | Mavrič Andraž | FA
+ F1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:08:00 -20:00PRAZNIKCreated at 17. 08. 26 09:05\, Last changed 17.
+  08. 26 09:05po 29. 03. 27 08:00-20:00Eventeventname:PRAZNIKtitlenote:Colo
+ r:#ccccccRapla Id:edb82b9f-e2a0-4748-9367-90a1bcca4873Reserved by:marjanaR
+ esources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270329T080000
+DTEND;TZID=Europe/Ljubljana:20270329T200000
+DTSTAMP:20261129T141247Z
+UID:92ed69af0205fcdec9387dbd@urnik.ung.si
+DESCRIPTION:08:00 -20:00 | PRAZNIK | PRAZNIK | #cccccc | Rapla Id: | edb8
+ 2b9f-e2a0-4748-9367-90a1bcca4873 | Reserved by: | marjana | Resources: | F
+ AF1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 30. 03. 27 09:30-12:30Preda
+ vanja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ff
+ ccccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResour
+ ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270330T093000
+DTEND;TZID=Europe/Ljubljana:20270330T123000
+DTSTAMP:20261129T141247Z
+UID:949c52f5edd1b28af3782246@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
+ 6 10:07\, Last changed 2. 11. 26 14:40sr 31. 03. 27 09:30-12:30Vajeeventna
+ me:Splošna in anorganska kemijatitlenote:Color:#00ccccRapla Id:ea76baa6-9
+ 1d6-4e57-ab69-44ec3f062b7fReserved by:marjanaResources:FAF1 - 2. letnik | 
+ P3\, AJDPersons:Danghyan Mark
+DTSTART;TZID=Europe/Ljubljana:20270331T093000
+DTEND;TZID=Europe/Ljubljana:20270331T123000
+DTSTAMP:20261129T141247Z
+UID:b7615b098835b282af915ac2@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
+ ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
+ -44ec3f062b7f | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P
+ 3\, AJD | Persons: | Danghyan Mark | Danghyan Mark | FAF1 - 2. letnik | P3
+ \, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -17:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 31. 03. 27 13:00-17:00Predavanja +
+  Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e5
+ 6f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. l
+ etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270331T130000
+DTEND;TZID=Europe/Ljubljana:20270331T170000
+DTSTAMP:20261129T141247Z
+UID:28cb42d68fb53aa8d9502ea0@urnik.ung.si
+DESCRIPTION:13:00 -17:00 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 1. 04. 27 09:30-12:30Predavanja + Vajeevent
+ name:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-95
+ e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPer
+ sons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270401T093000
+DTEND;TZID=Europe/Ljubljana:20270401T123000
+DTSTAMP:20261129T141247Z
+UID:eebd92ca65e13bc1f764ae78@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -17:00Kvantna mehanika\, P+VCreated at 15. 05. 26 10:31\, L
+ ast changed 2. 11. 26 14:38po 5. 04. 27 13:00-17:00Predavanja + Vajeeventn
+ ame:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e8d30c4a-beb8-4123-98c
+ b-01ba40fb749aReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPers
+ ons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270405T130000
+DTEND;TZID=Europe/Ljubljana:20270405T170000
+DTSTAMP:20261129T141247Z
+UID:bdea9ef5d57f223d1b9a239d@urnik.ung.si
+DESCRIPTION:13:00 -17:00 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e8d30c4a-beb8-4123-98cb-01ba40fb74
+ 9a | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 6. 04. 27 09:30-12:30Predav
+ anja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ffc
+ cccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResourc
+ es:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270406T093000
+DTEND;TZID=Europe/Ljubljana:20270406T123000
+DTSTAMP:20261129T141247Z
+UID:ca68c713a92bbe54ea893091@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
+ 6 10:07\, Last changed 2. 11. 26 14:40sr 7. 04. 27 09:30-12:30Vajeeventnam
+ e:Splošna in anorganska kemijatitlenote:Color:#00ccccRapla Id:ea76baa6-91
+ d6-4e57-ab69-44ec3f062b7fReserved by:marjanaResources:FAF1 - 2. letnik | P
+ 3\, AJDPersons:Danghyan Mark
+DTSTART;TZID=Europe/Ljubljana:20270407T093000
+DTEND;TZID=Europe/Ljubljana:20270407T123000
+DTSTAMP:20261129T141247Z
+UID:8e7f9bf098a4c5f09cee6261@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
+ ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
+ -44ec3f062b7f | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P
+ 3\, AJD | Persons: | Danghyan Mark | Danghyan Mark | FAF1 - 2. letnik | P3
+ \, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -17:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 7. 04. 27 13:00-17:00Predavanja + 
+ Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e56
+ f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. le
+ tnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270407T130000
+DTEND;TZID=Europe/Ljubljana:20270407T170000
+DTSTAMP:20261129T141247Z
+UID:56c991a698623d5ef4ff7e4b@urnik.ung.si
+DESCRIPTION:13:00 -17:00 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 8. 04. 27 09:30-12:30Predavanja + Vajeevent
+ name:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-95
+ e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPer
+ sons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270408T093000
+DTEND;TZID=Europe/Ljubljana:20270408T123000
+DTSTAMP:20261129T141247Z
+UID:0874d9aaec19af9b875f0829@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -17:00Kvantna mehanika\, P+VCreated at 15. 05. 26 10:31\, L
+ ast changed 2. 11. 26 14:38po 12. 04. 27 13:00-17:00Predavanja + Vajeevent
+ name:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e8d30c4a-beb8-4123-98
+ cb-01ba40fb749aReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPer
+ sons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270412T130000
+DTEND;TZID=Europe/Ljubljana:20270412T170000
+DTSTAMP:20261129T141247Z
+UID:877ffd10b8271c83168dd406@urnik.ung.si
+DESCRIPTION:13:00 -17:00 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e8d30c4a-beb8-4123-98cb-01ba40fb74
+ 9a | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 13. 04. 27 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:
+ #ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaRes
+ ources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270413T090000
+DTEND;TZID=Europe/Ljubljana:20270413T100000
+DTSTAMP:20261129T141247Z
+UID:605e6e1a9b9553614b0a62ab@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -13:00Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 13. 04. 27 10:00-13:00Preda
+ vanja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ff
+ ccccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResour
+ ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270413T100000
+DTEND;TZID=Europe/Ljubljana:20270413T130000
+DTSTAMP:20261129T141247Z
+UID:02609d1236e3d7aa56af49b6@urnik.ung.si
+DESCRIPTION:10:00 -13:00 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -16:00Astrofikza zvezd I\, P+VCreated at 15. 05. 26 10:31\,
+  Last changed 2. 11. 26 14:39to 13. 04. 27 13:00-16:00Predavanja + Vajeeve
+ ntname:Astrofikza zvezd Ititlenote:Color:#ffff00Rapla Id:ee2a121e-0eb9-44d
+ 4-b1af-916bc2611bb8Reserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJ
+ DPersons:Jankovič Taj | Erin
+DTSTART;TZID=Europe/Ljubljana:20270413T130000
+DTEND;TZID=Europe/Ljubljana:20270413T160000
+DTSTAMP:20261129T141247Z
+UID:4f84ff18ffea8e4449311d55@urnik.ung.si
+DESCRIPTION:13:00 -16:00 | Astrofikza zvezd I\, P+V | Predavanja + Vaje |
+  Astrofikza zvezd I | #ffff00 | Rapla Id: | ee2a121e-0eb9-44d4-b1af-916bc2
+ 611bb8 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD
+  | Persons: | Jankovič Taj | Erin | Jankovič Taj | Erin | FAF1 - 2. letn
+ ik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:16:00 -18:00Splošna in anorganska kemija - Vaje\, VCreated at 17
+ . 08. 26 09:51\, Last changed 17. 08. 26 10:19to 13. 04. 27 16:00-18:00Vaj
+ eeventname:Splošna in anorganska kemija - Vajetitlenote:Color:#00ffffRapl
+ a Id:e4e757a3-cee7-4e8d-99ba-7c72f3a954a8Reserved by:kajaResources:Študen
+ tski laboratorij\, VIP | FAF1 - 2. letnikPersons:Živalj Edin
+DTSTART;TZID=Europe/Ljubljana:20270413T160000
+DTEND;TZID=Europe/Ljubljana:20270413T180000
+DTSTAMP:20261129T141247Z
+UID:af160ebb96dcfd66f6ed38b0@urnik.ung.si
+DESCRIPTION:16:00 -18:00 | Splošna in anorganska kemija - Vaje\, V | Vaj
+ e | Splošna in anorganska kemija - Vaje | #00ffff | Rapla Id: | e4e757a3-
+ cee7-4e8d-99ba-7c72f3a954a8 | Reserved by: | kaja | Resources: | Študents
+ ki laboratorij\, VIP | FAF1 - 2. letnik | Persons: | Živalj Edin | Žival
+ j Edin | Študentski laboratorij\, VIP | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 14. 04. 27 09:30-13:30Predavanja +
+  Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e5
+ 6f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. l
+ etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270414T093000
+DTEND;TZID=Europe/Ljubljana:20270414T133000
+DTSTAMP:20261129T141247Z
+UID:08d5d800c2814a064eb42581@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:16:00 -18:00Splošna in anorganska kemija - Vaje\, VCreated at 17
+ . 08. 26 09:52\, Last changed 17. 08. 26 10:19sr 14. 04. 27 16:00-18:00Vaj
+ eeventname:Splošna in anorganska kemija - Vajetitlenote:Color:#00ffffRapl
+ a Id:e1f4967a-6ce0-4107-8432-ce3d755e79b8Reserved by:kajaResources:Študen
+ tski laboratorij\, VIP | FAF1 - 2. letnikPersons:Živalj Edin
+DTSTART;TZID=Europe/Ljubljana:20270414T160000
+DTEND;TZID=Europe/Ljubljana:20270414T180000
+DTSTAMP:20261129T141247Z
+UID:a6e413d3da9f274fcea3f820@urnik.ung.si
+DESCRIPTION:16:00 -18:00 | Splošna in anorganska kemija - Vaje\, V | Vaj
+ e | Splošna in anorganska kemija - Vaje | #00ffff | Rapla Id: | e1f4967a-
+ 6ce0-4107-8432-ce3d755e79b8 | Reserved by: | kaja | Resources: | Študents
+ ki laboratorij\, VIP | FAF1 - 2. letnik | Persons: | Živalj Edin | Žival
+ j Edin | Študentski laboratorij\, VIP | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 15. 04. 27 09:30-12:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270415T093000
+DTEND;TZID=Europe/Ljubljana:20270415T123000
+DTSTAMP:20261129T141247Z
+UID:c55de39084e699c7ef8a4b8a@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:00 -17:00Kvantna mehanika\, P+VCreated at 15. 05. 26 10:31\, L
+ ast changed 2. 11. 26 14:38po 19. 04. 27 13:00-17:00Predavanja + Vajeevent
+ name:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e8d30c4a-beb8-4123-98
+ cb-01ba40fb749aReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPer
+ sons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270419T130000
+DTEND;TZID=Europe/Ljubljana:20270419T170000
+DTSTAMP:20261129T141247Z
+UID:b6b79f6e4ed12edd4c9cac61@urnik.ung.si
+DESCRIPTION:13:00 -17:00 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e8d30c4a-beb8-4123-98cb-01ba40fb74
+ 9a | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
+  05. 26 10:31\, Last changed 2. 11. 26 14:39to 20. 04. 27 09:30-12:30Preda
+ vanja + Vajeeventname:Računalniško zajemanje podatkovtitlenote:Color:#ff
+ ccccRapla Id:e43144d1-64aa-4f61-bff6-1cd13d303429Reserved by:marjanaResour
+ ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
+DTSTART;TZID=Europe/Ljubljana:20270420T093000
+DTEND;TZID=Europe/Ljubljana:20270420T123000
+DTSTAMP:20261129T141247Z
+UID:c131bdb9ac1f31ee0ff53118@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
+ avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
+ e43144d1-64aa-4f61-bff6-1cd13d303429 | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Filipčič Andrej | Chahed Fir
+ as | Filipčič Andrej | Chahed Firas | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:16:00 -19:00Splošna in anorganska kemija - Vaje\, VCreated at 17
+ . 08. 26 09:50\, Last changed 17. 08. 26 10:19to 20. 04. 27 16:00-19:00Vaj
+ eeventname:Splošna in anorganska kemija - Vajetitlenote:Color:#00ffffRapl
+ a Id:e9b1b2ae-ae95-4c77-8770-35ef23dd85e9Reserved by:kajaResources:Študen
+ tski laboratorij\, VIP | FAF1 - 2. letnikPersons:Živalj Edin
+DTSTART;TZID=Europe/Ljubljana:20270420T160000
+DTEND;TZID=Europe/Ljubljana:20270420T190000
+DTSTAMP:20261129T141247Z
+UID:5c4cd04ef8314c43c15ac42a@urnik.ung.si
+DESCRIPTION:16:00 -19:00 | Splošna in anorganska kemija - Vaje\, V | Vaj
+ e | Splošna in anorganska kemija - Vaje | #00ffff | Rapla Id: | e9b1b2ae-
+ ae95-4c77-8770-35ef23dd85e9 | Reserved by: | kaja | Resources: | Študents
+ ki laboratorij\, VIP | FAF1 - 2. letnik | Persons: | Živalj Edin | Žival
+ j Edin | Študentski laboratorij\, VIP | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:16:00 -18:00Splošna in anorganska kemija - Vaje\, VCreated at 17
+ . 08. 26 09:51\, Last changed 17. 08. 26 10:20sr 21. 04. 27 16:00-18:00Vaj
+ eeventname:Splošna in anorganska kemija - Vajetitlenote:Color:#00ffffRapl
+ a Id:e79b078c-80ef-4c49-86bf-84ae15a4359dReserved by:kajaResources:Študen
+ tski laboratorij\, VIP | FAF1 - 2. letnikPersons:Živalj Edin
+DTSTART;TZID=Europe/Ljubljana:20270421T160000
+DTEND;TZID=Europe/Ljubljana:20270421T180000
+DTSTAMP:20261129T141247Z
+UID:91a5f57c7d0fadf2219c7349@urnik.ung.si
+DESCRIPTION:16:00 -18:00 | Splošna in anorganska kemija - Vaje\, V | Vaj
+ e | Splošna in anorganska kemija - Vaje | #00ffff | Rapla Id: | e79b078c-
+ 80ef-4c49-86bf-84ae15a4359d | Reserved by: | kaja | Resources: | Študents
+ ki laboratorij\, VIP | FAF1 - 2. letnik | Persons: | Živalj Edin | Žival
+ j Edin | Študentski laboratorij\, VIP | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 22. 04. 27 09:30-12:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270422T093000
+DTEND;TZID=Europe/Ljubljana:20270422T123000
+DTSTAMP:20261129T141247Z
+UID:470a575d3b08b6a23c01e27e@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:08:00 -20:00PRAZNIKCreated at 17. 08. 26 09:17\, Last changed 17.
+  08. 26 09:28to 27. 04. 27 08:00-20:00Eventeventname:PRAZNIKtitlenote:Colo
+ r:#ccccccRapla Id:e669c1bc-b357-4a7e-9158-cc0e4482ef1bReserved by:marjanaR
+ esources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270427T080000
+DTEND;TZID=Europe/Ljubljana:20270427T200000
+DTSTAMP:20261129T141247Z
+UID:4f1ea5011d781ae6beb69296@urnik.ung.si
+DESCRIPTION:08:00 -20:00 | PRAZNIK | PRAZNIK | #cccccc | Rapla Id: | e669
+ c1bc-b357-4a7e-9158-cc0e4482ef1b | Reserved by: | marjana | Resources: | F
+ AF1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:08:00 -20:00NI PEDAGOŠKIH AKTIVNOSTICreated at 17. 08. 26 09:28
+ \, Last changed 17. 08. 26 09:28sr 28. 04. 27 08:00-20:00Eventeventname:NI
+  PEDAGOŠKIH AKTIVNOSTItitlenote:Color:#ccccccRapla Id:e9b4bec0-d67b-42e3-
+ 8d0f-6543b9b31c86Reserved by:marjanaResources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270428T080000
+DTEND;TZID=Europe/Ljubljana:20270428T200000
+DTSTAMP:20261129T141247Z
+UID:d2608a2a80062b17a0629b30@urnik.ung.si
+DESCRIPTION:08:00 -20:00 | NI PEDAGOŠKIH AKTIVNOSTI | NI PEDAGOŠKIH AKT
+ IVNOSTI | #cccccc | Rapla Id: | e9b4bec0-d67b-42e3-8d0f-6543b9b31c86 | Res
+ erved by: | marjana | Resources: | FAF1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:08:00 -20:00NI PEDAGOŠKIH AKTIVNOSTICreated at 17. 08. 26 09:28
+ \, Last changed 17. 08. 26 09:28če 29. 04. 27 08:00-20:00Eventeventname:N
+ I PEDAGOŠKIH AKTIVNOSTItitlenote:Color:#ccccccRapla Id:e9b4bec0-d67b-42e3
+ -8d0f-6543b9b31c86Reserved by:marjanaResources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270429T080000
+DTEND;TZID=Europe/Ljubljana:20270429T200000
+DTSTAMP:20261129T141247Z
+UID:3604fe47f6d2b07d6285cf64@urnik.ung.si
+DESCRIPTION:08:00 -20:00 | NI PEDAGOŠKIH AKTIVNOSTI | NI PEDAGOŠKIH AKT
+ IVNOSTI | #cccccc | Rapla Id: | e9b4bec0-d67b-42e3-8d0f-6543b9b31c86 | Res
+ erved by: | marjana | Resources: | FAF1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:08:00 -20:00NI PEDAGOŠKIH AKTIVNOSTICreated at 17. 08. 26 09:28
+ \, Last changed 17. 08. 26 09:28pe 30. 04. 27 08:00-20:00Eventeventname:NI
+  PEDAGOŠKIH AKTIVNOSTItitlenote:Color:#ccccccRapla Id:e9b4bec0-d67b-42e3-
+ 8d0f-6543b9b31c86Reserved by:marjanaResources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270430T080000
+DTEND;TZID=Europe/Ljubljana:20270430T200000
+DTSTAMP:20261129T141247Z
+UID:52bebfd6013176546aa46851@urnik.ung.si
+DESCRIPTION:08:00 -20:00 | NI PEDAGOŠKIH AKTIVNOSTI | NI PEDAGOŠKIH AKT
+ IVNOSTI | #cccccc | Rapla Id: | e9b4bec0-d67b-42e3-8d0f-6543b9b31c86 | Res
+ erved by: | marjana | Resources: | FAF1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Statistična mehanika\, P+VCreated at 15. 05. 26 10:4
+ 0\, Last changed 2. 11. 26 14:41po 3. 05. 27 09:30-13:30Predavanja + Vajee
+ ventname:Statistična mehanikatitlenote:Color:#ff99ffRapla Id:e26351c4-c12
+ b-4a2f-8e6f-bc331d112d00Reserved by:marjanaResources:FAF1 - 2. letnik | P3
+ \, AJDPersons:Badasyan Artem | Tkachuk Vadym
+DTSTART;TZID=Europe/Ljubljana:20270503T093000
+DTEND;TZID=Europe/Ljubljana:20270503T133000
+DTSTAMP:20261129T141247Z
+UID:cf3a2f1701279c35ab0610a2@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Statistična mehanika\, P+V | Predavanja + Vaj
+ e | Statistična mehanika | #ff99ff | Rapla Id: | e26351c4-c12b-4a2f-8e6f-
+ bc331d112d00 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3
+ \, AJD | Persons: | Badasyan Artem | Tkachuk Vadym | Badasyan Artem | Tkac
+ huk Vadym | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -16:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:31\, L
+ ast changed 2. 11. 26 14:38po 3. 05. 27 13:30-16:30Predavanja + Vajeeventn
+ ame:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e8d30c4a-beb8-4123-98c
+ b-01ba40fb749aReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPers
+ ons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270503T133000
+DTEND;TZID=Europe/Ljubljana:20270503T163000
+DTSTAMP:20261129T141247Z
+UID:6342fc1fb7535f73b08477ce@urnik.ung.si
+DESCRIPTION:13:30 -16:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e8d30c4a-beb8-4123-98cb-01ba40fb74
+ 9a | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 15:
+ 45\, Last changed 2. 11. 26 14:41to 4. 05. 27 09:30-13:30Predavanja + Vaje
+ eventname:Astronomska opazovanjatitlenote:Color:#ccccffRapla Id:e887ffcf-f
+ ca2-491a-aa21-3315ce9464a8Reserved by:marjanaResources:FAF1 - 2. letnik | 
+ P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
+DTSTART;TZID=Europe/Ljubljana:20270504T093000
+DTEND;TZID=Europe/Ljubljana:20270504T133000
+DTSTAMP:20261129T141247Z
+UID:e14e2c786f999a4dfcca4b49@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Astronomska opazovanja\, P+V | Predavanja + Va
+ je | Astronomska opazovanja | #ccccff | Rapla Id: | e887ffcf-fca2-491a-aa2
+ 1-3315ce9464a8 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Petrushevska Tanja | Kolar Darko | Petrushevska Tanj
+ a | Kolar Darko | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -16:30Moderne metode umetne inteligence\, P+VCreated at 15.
+  05. 26 15:58\, Last changed 2. 11. 26 14:41to 4. 05. 27 13:30-16:30Predav
+ anja + Vajeeventname:Moderne metode umetne inteligencetitlenote:Color:#990
+ 099Rapla Id:e50225f6-b61c-4ab9-99e1-fd1e0336f2aaReserved by:marjanaResourc
+ es:FAF1 - 2. letnik | P3\, AJDPersons:Bhattacharyya Saptashwa
+DTSTART;TZID=Europe/Ljubljana:20270504T133000
+DTEND;TZID=Europe/Ljubljana:20270504T163000
+DTSTAMP:20261129T141247Z
+UID:242811c7205e55fdc424d0e2@urnik.ung.si
+DESCRIPTION:13:30 -16:30 | Moderne metode umetne inteligence\, P+V | Pred
+ avanja + Vaje | Moderne metode umetne inteligence | #990099 | Rapla Id: | 
+ e50225f6-b61c-4ab9-99e1-fd1e0336f2aa | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Bhattacharyya Saptashwa | Bhat
+ tacharyya Saptashwa | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -16:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
+ 9\, Last changed 2. 11. 26 14:41sr 5. 05. 27 13:30-16:30Predavanja + Vajee
+ ventname:Statisitčna mehanikatitlenote:Color:#ff99ffRapla Id:ed9e5be5-008
+ f-45ca-a622-9e1c3ec4c134Reserved by:marjanaResources:FAF1 - 2. letnik | P3
+ \, AJDPersons:Badasyan Artem | Tkachuk Vadym
+DTSTART;TZID=Europe/Ljubljana:20270505T133000
+DTEND;TZID=Europe/Ljubljana:20270505T163000
+DTSTAMP:20261129T141247Z
+UID:f7f65757181c77fc60eaec45@urnik.ung.si
+DESCRIPTION:13:30 -16:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
+ e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
+ 9e1c3ec4c134 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3
+ \, AJD | Persons: | Badasyan Artem | Tkachuk Vadym | Badasyan Artem | Tkac
+ huk Vadym | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 6. 05. 27 09:30-13:30Predavanja + Vajeevent
+ name:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-95
+ e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPer
+ sons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270506T093000
+DTEND;TZID=Europe/Ljubljana:20270506T133000
+DTSTAMP:20261129T141247Z
+UID:006fcc2c6997fbf04f4aee59@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -16:30Moderne metode umetne inteligence\, P+VCreated at 15.
+  05. 26 15:58\, Last changed 2. 11. 26 14:41če 6. 05. 27 13:30-16:30Preda
+ vanja + Vajeeventname:Moderne metode umetne inteligencetitlenote:Color:#99
+ 0099Rapla Id:e7927662-3942-4c92-a184-4e1e521e087eReserved by:marjanaResour
+ ces:FAF1 - 2. letnik | P3\, AJDPersons:Bhattacharyya Saptashwa
+DTSTART;TZID=Europe/Ljubljana:20270506T133000
+DTEND;TZID=Europe/Ljubljana:20270506T163000
+DTSTAMP:20261129T141247Z
+UID:a95ab19d55432e11b03030a2@urnik.ung.si
+DESCRIPTION:13:30 -16:30 | Moderne metode umetne inteligence\, P+V | Pred
+ avanja + Vaje | Moderne metode umetne inteligence | #990099 | Rapla Id: | 
+ e7927662-3942-4c92-a184-4e1e521e087e | Reserved by: | marjana | Resources:
+  | FAF1 - 2. letnik | P3\, AJD | Persons: | Bhattacharyya Saptashwa | Bhat
+ tacharyya Saptashwa | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Statistična mehanika\, P+VCreated at 15. 05. 26 10:3
+ 9\, Last changed 2. 11. 26 14:41pe 7. 05. 27 09:30-13:30Predavanja + Vajee
+ ventname:Statistična mehanikatitlenote:Color:#ff99ffRapla Id:e3f17256-5e1
+ e-4eeb-8140-5848ef2c6c9bReserved by:marjanaResources:FAF1 - 2. letnik | P3
+ \, AJDPersons:Badasyan Artem | Tkachuk Vadym
+DTSTART;TZID=Europe/Ljubljana:20270507T093000
+DTEND;TZID=Europe/Ljubljana:20270507T133000
+DTSTAMP:20261129T141247Z
+UID:70a1d9b6c2db71b719ddadc4@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Statistična mehanika\, P+V | Predavanja + Vaj
+ e | Statistična mehanika | #ff99ff | Rapla Id: | e3f17256-5e1e-4eeb-8140-
+ 5848ef2c6c9b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3
+ \, AJD | Persons: | Badasyan Artem | Tkachuk Vadym | Badasyan Artem | Tkac
+ huk Vadym | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 11. 05. 27 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:
+ #ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaRes
+ ources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270511T090000
+DTEND;TZID=Europe/Ljubljana:20270511T100000
+DTSTAMP:20261129T141247Z
+UID:1f7ea32b72a70f1725d5e83b@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -13:00Astronomska opazovanja\, P+VCreated at 15. 05. 26 14:
+ 00\, Last changed 2. 11. 26 14:41to 11. 05. 27 10:00-13:00Predavanja + Vaj
+ eeventname:Astronomska opazovanjatitlenote:Color:#ccccffRapla Id:ee803ce9-
+ acb0-4a24-b0c2-297242206b17Reserved by:marjanaResources:FAF1 - 2. letnik |
+  P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
+DTSTART;TZID=Europe/Ljubljana:20270511T100000
+DTEND;TZID=Europe/Ljubljana:20270511T130000
+DTSTAMP:20261129T141247Z
+UID:3c1c905617c7443861e85345@urnik.ung.si
+DESCRIPTION:10:00 -13:00 | Astronomska opazovanja\, P+V | Predavanja + Va
+ je | Astronomska opazovanja | #ccccff | Rapla Id: | ee803ce9-acb0-4a24-b0c
+ 2-297242206b17 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Petrushevska Tanja | Kolar Darko | Petrushevska Tanj
+ a | Kolar Darko | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 12. 05. 27 09:30-13:30Predavanja +
+  Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e5
+ 6f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. l
+ etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270512T093000
+DTEND;TZID=Europe/Ljubljana:20270512T133000
+DTSTAMP:20261129T141247Z
+UID:42cd16e8f4cb591884f1bae9@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -16:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
+ 9\, Last changed 2. 11. 26 14:41sr 12. 05. 27 13:30-16:30Predavanja + Vaje
+ eventname:Statisitčna mehanikatitlenote:Color:#ff99ffRapla Id:ed9e5be5-00
+ 8f-45ca-a622-9e1c3ec4c134Reserved by:marjanaResources:FAF1 - 2. letnik | P
+ 3\, AJDPersons:Badasyan Artem | Tkachuk Vadym
+DTSTART;TZID=Europe/Ljubljana:20270512T133000
+DTEND;TZID=Europe/Ljubljana:20270512T163000
+DTSTAMP:20261129T141247Z
+UID:e1ef63983042e5beb4396088@urnik.ung.si
+DESCRIPTION:13:30 -16:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
+ e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
+ 9e1c3ec4c134 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3
+ \, AJD | Persons: | Badasyan Artem | Tkachuk Vadym | Badasyan Artem | Tkac
+ huk Vadym | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 13. 05. 27 09:30-13:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270513T093000
+DTEND;TZID=Europe/Ljubljana:20270513T133000
+DTSTAMP:20261129T141247Z
+UID:bd8049ca60a981acdf8aca27@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 13:
+ 59\, Last changed 2. 11. 26 14:41to 18. 05. 27 09:30-13:30Predavanja + Vaj
+ eeventname:Astronomska opazovanjatitlenote:Color:#ccccffRapla Id:efb25f5f-
+ 4054-46f5-8f2e-cb8b7bd3fc77Reserved by:marjanaResources:FAF1 - 2. letnik |
+  P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
+DTSTART;TZID=Europe/Ljubljana:20270518T093000
+DTEND;TZID=Europe/Ljubljana:20270518T133000
+DTSTAMP:20261129T141247Z
+UID:1ac395cd5bd9d9444284f184@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Astronomska opazovanja\, P+V | Predavanja + Va
+ je | Astronomska opazovanja | #ccccff | Rapla Id: | efb25f5f-4054-46f5-8f2
+ e-cb8b7bd3fc77 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Petrushevska Tanja | Kolar Darko | Petrushevska Tanj
+ a | Kolar Darko | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 19. 05. 27 09:30-13:30Predavanja +
+  Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e5
+ 6f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. l
+ etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270519T093000
+DTEND;TZID=Europe/Ljubljana:20270519T133000
+DTSTAMP:20261129T141247Z
+UID:123fcd48cc5d241a0eb941b6@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -16:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
+ 9\, Last changed 2. 11. 26 14:41sr 19. 05. 27 13:30-16:30Predavanja + Vaje
+ eventname:Statisitčna mehanikatitlenote:Color:#ff99ffRapla Id:ed9e5be5-00
+ 8f-45ca-a622-9e1c3ec4c134Reserved by:marjanaResources:FAF1 - 2. letnik | P
+ 3\, AJDPersons:Badasyan Artem | Tkachuk Vadym
+DTSTART;TZID=Europe/Ljubljana:20270519T133000
+DTEND;TZID=Europe/Ljubljana:20270519T163000
+DTSTAMP:20261129T141247Z
+UID:a70fa5748c65102f7086e1d4@urnik.ung.si
+DESCRIPTION:13:30 -16:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
+ e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
+ 9e1c3ec4c134 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3
+ \, AJD | Persons: | Badasyan Artem | Tkachuk Vadym | Badasyan Artem | Tkac
+ huk Vadym | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
+ ast changed 2. 11. 26 14:40če 20. 05. 27 09:30-13:30Predavanja + Vajeeven
+ tname:Kvantna mehanikatitlenote:Color:#996600Rapla Id:e4f12ec2-5e69-4333-9
+ 5e3-3e69e0d2aa6bReserved by:marjanaResources:FAF1 - 2. letnik | P3\, AJDPe
+ rsons:de Ninno Giovanni | Pagani Carlo
+DTSTART;TZID=Europe/Ljubljana:20270520T093000
+DTEND;TZID=Europe/Ljubljana:20270520T133000
+DTSTAMP:20261129T141247Z
+UID:9112dd81b13cd8476957f491@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
+ vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
+ 6b | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3\, AJD | P
+ ersons: | de Ninno Giovanni | Pagani Carlo | de Ninno Giovanni | Pagani Ca
+ rlo | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12. 
+ 05. 26 10:37to 25. 05. 27 09:00-10:00Eventeventname:ZAJTRKtitlenote:Color:
+ #ff3333Rapla Id:ecb0f8d5-3be7-4446-9091-cd63c0a81e06Reserved by:marjanaRes
+ ources:FAF1 - 2. letnik
+DTSTART;TZID=Europe/Ljubljana:20270525T090000
+DTEND;TZID=Europe/Ljubljana:20270525T100000
+DTSTAMP:20261129T141247Z
+UID:8c7291b8374fca2aec284c52@urnik.ung.si
+DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
+ d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
+ 1 - 2. letnik | FAF1 - 2. letnik
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10:00 -13:00Astronomska opazovanja\, P+VCreated at 15. 05. 26 14:
+ 00\, Last changed 2. 11. 26 14:41to 25. 05. 27 10:00-13:00Predavanja + Vaj
+ eeventname:Astronomska opazovanjatitlenote:Color:#ccccffRapla Id:ee803ce9-
+ acb0-4a24-b0c2-297242206b17Reserved by:marjanaResources:FAF1 - 2. letnik |
+  P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
+DTSTART;TZID=Europe/Ljubljana:20270525T100000
+DTEND;TZID=Europe/Ljubljana:20270525T130000
+DTSTAMP:20261129T141247Z
+UID:d3e8f3c9169baa5d5e2dab59@urnik.ung.si
+DESCRIPTION:10:00 -13:00 | Astronomska opazovanja\, P+V | Predavanja + Va
+ je | Astronomska opazovanja | #ccccff | Rapla Id: | ee803ce9-acb0-4a24-b0c
+ 2-297242206b17 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Petrushevska Tanja | Kolar Darko | Petrushevska Tanj
+ a | Kolar Darko | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 26. 05. 27 09:30-13:30Predavanja +
+  Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e5
+ 6f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. l
+ etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270526T093000
+DTEND;TZID=Europe/Ljubljana:20270526T133000
+DTSTAMP:20261129T141247Z
+UID:992208a910e129a6875e0ee8@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -16:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
+ 9\, Last changed 2. 11. 26 14:41sr 26. 05. 27 13:30-16:30Predavanja + Vaje
+ eventname:Statisitčna mehanikatitlenote:Color:#ff99ffRapla Id:ed9e5be5-00
+ 8f-45ca-a622-9e1c3ec4c134Reserved by:marjanaResources:FAF1 - 2. letnik | P
+ 3\, AJDPersons:Badasyan Artem | Tkachuk Vadym
+DTSTART;TZID=Europe/Ljubljana:20270526T133000
+DTEND;TZID=Europe/Ljubljana:20270526T163000
+DTSTAMP:20261129T141247Z
+UID:ccbf32c53acd7450fd5b5148@urnik.ung.si
+DESCRIPTION:13:30 -16:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
+ e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
+ 9e1c3ec4c134 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3
+ \, AJD | Persons: | Badasyan Artem | Tkachuk Vadym | Badasyan Artem | Tkac
+ huk Vadym | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 14:
+ 06\, Last changed 2. 11. 26 14:42če 27. 05. 27 09:30-12:30Predavanja + Va
+ jeeventname:Astronomska opazovanjatitlenote:Color:#ccccffRapla Id:ef18003b
+ -12dc-4be7-88ab-5eed32e4de86Reserved by:marjanaResources:FAF1 - 2. letnik 
+ | P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
+DTSTART;TZID=Europe/Ljubljana:20270527T093000
+DTEND;TZID=Europe/Ljubljana:20270527T123000
+DTSTAMP:20261129T141247Z
+UID:b1fc1723ffb376524707368e@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Astronomska opazovanja\, P+V | Predavanja + Va
+ je | Astronomska opazovanja | #ccccff | Rapla Id: | ef18003b-12dc-4be7-88a
+ b-5eed32e4de86 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Petrushevska Tanja | Kolar Darko | Petrushevska Tanj
+ a | Kolar Darko | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 13:
+ 59\, Last changed 2. 11. 26 14:41to 1. 06. 27 09:30-13:30Predavanja + Vaje
+ eventname:Astronomska opazovanjatitlenote:Color:#ccccffRapla Id:efb25f5f-4
+ 054-46f5-8f2e-cb8b7bd3fc77Reserved by:marjanaResources:FAF1 - 2. letnik | 
+ P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
+DTSTART;TZID=Europe/Ljubljana:20270601T093000
+DTEND;TZID=Europe/Ljubljana:20270601T133000
+DTSTAMP:20261129T141247Z
+UID:653df051d40611d3b149cc0c@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Astronomska opazovanja\, P+V | Predavanja + Va
+ je | Astronomska opazovanja | #ccccff | Rapla Id: | efb25f5f-4054-46f5-8f2
+ e-cb8b7bd3fc77 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Petrushevska Tanja | Kolar Darko | Petrushevska Tanj
+ a | Kolar Darko | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26 
+ 10:29\, Last changed 17. 11. 26 10:23sr 2. 06. 27 09:30-13:30Predavanja + 
+ Vajeeventname:Fizikalni laboratorij IIItitlenote:Color:#ccffccRapla Id:e56
+ f2595-555f-4e73-9e8c-4d2a7a4b3b4aReserved by:marjanaResources:FAF1 - 2. le
+ tnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
+DTSTART;TZID=Europe/Ljubljana:20270602T093000
+DTEND;TZID=Europe/Ljubljana:20270602T133000
+DTSTAMP:20261129T141247Z
+UID:58265d9aaf0504ec21fcdf07@urnik.ung.si
+DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
+  Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
+ 73-9e8c-4d2a7a4b3b4a | Reserved by: | marjana | Resources: | FAF1 - 2. let
+ nik | P3\, AJD | Persons: | Pastukhova Nadiia | Verma Shiv | Pastukhova Na
+ diia | Verma Shiv | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13:30 -17:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
+ 9\, Last changed 2. 11. 26 14:41sr 2. 06. 27 13:30-17:30Predavanja + Vajee
+ ventname:Statisitčna mehanikatitlenote:Color:#ff99ffRapla Id:ed9e5be5-008
+ f-45ca-a622-9e1c3ec4c134Reserved by:marjanaResources:FAF1 - 2. letnik | P3
+ \, AJDPersons:Badasyan Artem | Tkachuk Vadym
+DTSTART;TZID=Europe/Ljubljana:20270602T133000
+DTEND;TZID=Europe/Ljubljana:20270602T173000
+DTSTAMP:20261129T141247Z
+UID:4de91b92dc1177e5c3ec621d@urnik.ung.si
+DESCRIPTION:13:30 -17:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
+ e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
+ 9e1c3ec4c134 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | P3
+ \, AJD | Persons: | Badasyan Artem | Tkachuk Vadym | Badasyan Artem | Tkac
+ huk Vadym | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:30 -12:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 14:
+ 06\, Last changed 2. 11. 26 14:42če 3. 06. 27 09:30-12:30Predavanja + Vaj
+ eeventname:Astronomska opazovanjatitlenote:Color:#ccccffRapla Id:ef18003b-
+ 12dc-4be7-88ab-5eed32e4de86Reserved by:marjanaResources:FAF1 - 2. letnik |
+  P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
+DTSTART;TZID=Europe/Ljubljana:20270603T093000
+DTEND;TZID=Europe/Ljubljana:20270603T123000
+DTSTAMP:20261129T141247Z
+UID:d1cc5543bd32600731ab44fd@urnik.ung.si
+DESCRIPTION:09:30 -12:30 | Astronomska opazovanja\, P+V | Predavanja + Va
+ je | Astronomska opazovanja | #ccccff | Rapla Id: | ef18003b-12dc-4be7-88a
+ b-5eed32e4de86 | Reserved by: | marjana | Resources: | FAF1 - 2. letnik | 
+ P3\, AJD | Persons: | Petrushevska Tanja | Kolar Darko | Petrushevska Tanj
+ a | Kolar Darko | FAF1 - 2. letnik | P3\, AJD
+END:VEVENT
+END:VCALENDAR
