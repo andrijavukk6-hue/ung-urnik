@@ -1,0 +1,25 @@
+name: Sync UNG Timetable
+on:
+  schedule:
+    - cron: "15 * * * *" # Runs hourly at :15
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-ics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 icalendar
+      - run: python sync_urnik.py
+      - name: Commit updated calendar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add urnik.ics
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update urnik.ics" && git push)
