@@ -11,7 +11,7 @@ SUMMARY:11:30 -15:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
   P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20261130T113000
 DTEND;TZID=Europe/Ljubljana:20261130T153000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:0d9992ed2f790aaa574dedd3@urnik.ung.si
 DESCRIPTION:11:30 -15:30 | Matematična fizika II\, P+V | Predavanja + Va
  je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
@@ -26,7 +26,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  urces:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20261201T090000
 DTEND;TZID=Europe/Ljubljana:20261201T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:ada3fd54eeba49958f139c5d@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -40,7 +40,7 @@ SUMMARY:10:00 -14:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
  s:Ressel Barbara | Xotta Francesco
 DTSTART;TZID=Europe/Ljubljana:20261201T100000
 DTEND;TZID=Europe/Ljubljana:20261201T140000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:09e39c4766da740650fb2908@urnik.ung.si
 DESCRIPTION:10:00 -14:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
  ektrodinamika | #ffff00 | Rapla Id: | e28b5174-0f22-40c3-b2ea-78a5b83adb11
@@ -56,7 +56,7 @@ SUMMARY:09:30 -13:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
  P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20261202T093000
 DTEND;TZID=Europe/Ljubljana:20261202T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:00eddfdf9fa1936844a6f4f7@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Matematična fizika II\, P+V | Predavanja + Va
  je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
@@ -72,7 +72,7 @@ SUMMARY:13:30 -15:30Fizikalni laboratorij II\, P+VCreated at 15. 05. 26 0
  k | P3\, AJDPersons:Drinovec Luka | Osama Rokaya
 DTSTART;TZID=Europe/Ljubljana:20261202T133000
 DTEND;TZID=Europe/Ljubljana:20261202T153000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:e5bee5dc85eee6c6d0cf7c03@urnik.ung.si
 DESCRIPTION:13:30 -15:30 | Fizikalni laboratorij II\, P+V | Predavanja + 
  Vaje | Fizikalni laboratorij II | #cc00cc | Rapla Id: | e254ce5d-5728-46bf
@@ -88,7 +88,7 @@ SUMMARY:09:00 -13:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
  ns:Ressel Barbara | Xotta Francesco
 DTSTART;TZID=Europe/Ljubljana:20261208T090000
 DTEND;TZID=Europe/Ljubljana:20261208T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:f85493178b2e343142a578da@urnik.ung.si
 DESCRIPTION:09:00 -13:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
  ektrodinamika | #ffff00 | Rapla Id: | e31f74f7-32d4-4ffb-94f5-e44aef2ed40e
@@ -104,7 +104,7 @@ SUMMARY:09:30 -13:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
  P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20261209T093000
 DTEND;TZID=Europe/Ljubljana:20261209T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:4280515b9e44c17262114ee6@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Matematična fizika II\, P+V | Predavanja + Va
  je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
@@ -120,7 +120,7 @@ SUMMARY:13:30 -15:30Fizikalni laboratorij II\, P+VCreated at 15. 05. 26 0
  k | P3\, AJDPersons:Drinovec Luka | Osama Rokaya
 DTSTART;TZID=Europe/Ljubljana:20261209T133000
 DTEND;TZID=Europe/Ljubljana:20261209T153000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:a5cc03fcae8fb0f8a9121728@urnik.ung.si
 DESCRIPTION:13:30 -15:30 | Fizikalni laboratorij II\, P+V | Predavanja + 
  Vaje | Fizikalni laboratorij II | #cc00cc | Rapla Id: | e254ce5d-5728-46bf
@@ -136,7 +136,7 @@ SUMMARY:09:30 -13:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
   P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20261214T093000
 DTEND;TZID=Europe/Ljubljana:20261214T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:15fb22568d1911f99baa072d@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Matematična fizika II\, P+V | Predavanja + Va
  je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
@@ -152,7 +152,7 @@ SUMMARY:13:30 -15:30Fizikalni laboratorij II\, P+VCreated at 15. 05. 26 1
  nik | P3\, AJDPersons:Drinovec Luka | Osama Rokaya
 DTSTART;TZID=Europe/Ljubljana:20261214T133000
 DTEND;TZID=Europe/Ljubljana:20261214T153000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:d239aea14dd3692c703a365e@urnik.ung.si
 DESCRIPTION:13:30 -15:30 | Fizikalni laboratorij II\, P+V | Predavanja + 
  Vaje | Fizikalni laboratorij II | #cc00cc | Rapla Id: | e234e7c8-5325-4a4b
@@ -167,7 +167,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  ources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20261215T090000
 DTEND;TZID=Europe/Ljubljana:20261215T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:34adc20c42acc69bdbec448f@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -181,7 +181,7 @@ SUMMARY:10:00 -14:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
  ns:Ressel Barbara | Xotta Francesco
 DTSTART;TZID=Europe/Ljubljana:20261215T100000
 DTEND;TZID=Europe/Ljubljana:20261215T140000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:075c1dc326f5c6c219c72ff8@urnik.ung.si
 DESCRIPTION:10:00 -14:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
  ektrodinamika | #ffff00 | Rapla Id: | e16c54b5-99fa-4447-a438-1d733fd75f47
@@ -197,7 +197,7 @@ SUMMARY:09:30 -13:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
   P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20261216T093000
 DTEND;TZID=Europe/Ljubljana:20261216T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:2d6b91ff9faf6aebc22b751b@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Matematična fizika II\, P+V | Predavanja + Va
  je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
@@ -213,7 +213,7 @@ SUMMARY:13:30 -15:30Fizikalni laboratorij II\, P+VCreated at 15. 05. 26 0
  ik | P3\, AJDPersons:Drinovec Luka | Osama Rokaya
 DTSTART;TZID=Europe/Ljubljana:20261216T133000
 DTEND;TZID=Europe/Ljubljana:20261216T153000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:fe279b6bb1b6aca3c80b6423@urnik.ung.si
 DESCRIPTION:13:30 -15:30 | Fizikalni laboratorij II\, P+V | Predavanja + 
  Vaje | Fizikalni laboratorij II | #cc00cc | Rapla Id: | e254ce5d-5728-46bf
@@ -229,7 +229,7 @@ SUMMARY:09:00 -13:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
  ons:Ressel Barbara | Xotta Francesco
 DTSTART;TZID=Europe/Ljubljana:20261222T090000
 DTEND;TZID=Europe/Ljubljana:20261222T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:a7786385fa2a02ad2fba55cd@urnik.ung.si
 DESCRIPTION:09:00 -13:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
  ektrodinamika | #ffff00 | Rapla Id: | ef6eef80-8041-4285-bb2a-347654fbf416
@@ -244,7 +244,7 @@ SUMMARY:08:00 -20:00PRAZNIKCreated at 13. 05. 26 11:45\, Last changed 13.
  esources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20261225T080000
 DTEND;TZID=Europe/Ljubljana:20261225T200000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:1d5ee608053bfab6e2f00785@urnik.ung.si
 DESCRIPTION:08:00 -20:00 | PRAZNIK | PRAZNIK | #ff0099 | Rapla Id: | e1a6
  6edd-9617-48df-a496-fc45930cecf4 | Reserved by: | marjana | Resources: | F
@@ -257,7 +257,7 @@ SUMMARY:08:00 -20:00PRAZNIKCreated at 13. 05. 26 11:40\, Last changed 13.
  sources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270101T080000
 DTEND;TZID=Europe/Ljubljana:20270101T200000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:d0d0aef3540d5e96866c017e@urnik.ung.si
 DESCRIPTION:08:00 -20:00 | PRAZNIK | PRAZNIK | #ff3399 | Rapla Id: | eea2
  75ac-b943-4a7b-b742-5c9e7ea11ac1 | Reserved by: | marjana | Resources: | F
@@ -271,7 +271,7 @@ SUMMARY:09:00 -13:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
  ns:Ressel Barbara | Xotta Francesco
 DTSTART;TZID=Europe/Ljubljana:20270105T090000
 DTEND;TZID=Europe/Ljubljana:20270105T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:25a58e2097573ce2fdb9e9e8@urnik.ung.si
 DESCRIPTION:09:00 -13:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
  ektrodinamika | #ffff00 | Rapla Id: | e683dc90-f053-496f-9592-65861987b27f
@@ -286,7 +286,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  ources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270112T090000
 DTEND;TZID=Europe/Ljubljana:20270112T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:070245b7d9e54c0f3c0db324@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -300,7 +300,7 @@ SUMMARY:10:00 -14:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
  ns:Ressel Barbara | Xotta Francesco
 DTSTART;TZID=Europe/Ljubljana:20270112T100000
 DTEND;TZID=Europe/Ljubljana:20270112T140000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:29a681248619b4bd16f31ab8@urnik.ung.si
 DESCRIPTION:10:00 -14:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
  ektrodinamika | #ffff00 | Rapla Id: | e5213aab-dc19-421f-8232-6c04cf12041a
@@ -316,7 +316,7 @@ SUMMARY:09:30 -13:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
   P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270113T093000
 DTEND;TZID=Europe/Ljubljana:20270113T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:324778ef0f8f82571f4407b2@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Matematična fizika II\, P+V | Predavanja + Va
  je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
@@ -332,7 +332,7 @@ SUMMARY:13:30 -15:30Fizikalni laboratorij II\, P+VCreated at 15. 05. 26 0
  ik | P3\, AJDPersons:Drinovec Luka | Osama Rokaya
 DTSTART;TZID=Europe/Ljubljana:20270113T133000
 DTEND;TZID=Europe/Ljubljana:20270113T153000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:43472e0adc388dc7c5df964a@urnik.ung.si
 DESCRIPTION:13:30 -15:30 | Fizikalni laboratorij II\, P+V | Predavanja + 
  Vaje | Fizikalni laboratorij II | #cc00cc | Rapla Id: | e254ce5d-5728-46bf
@@ -348,7 +348,7 @@ SUMMARY:09:30 -13:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
  | P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270118T093000
 DTEND;TZID=Europe/Ljubljana:20270118T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:ebb29e58ab4efb4bdd5d6b19@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Matematična fizika II\, P+V | Predavanja + Va
  je | Matematična fizika II | #ff9933 | Rapla Id: | e42f85e4-8f9d-49e4-9a4
@@ -364,7 +364,7 @@ SUMMARY:13:30 -15:30Fizikalni laboratorij II\, P+VCreated at 15. 05. 26 1
  nik | P3\, AJDPersons:Drinovec Luka | Osama Rokaya
 DTSTART;TZID=Europe/Ljubljana:20270118T133000
 DTEND;TZID=Europe/Ljubljana:20270118T153000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:919601649ed5bf0e7b19b9f5@urnik.ung.si
 DESCRIPTION:13:30 -15:30 | Fizikalni laboratorij II\, P+V | Predavanja + 
  Vaje | Fizikalni laboratorij II | #cc00cc | Rapla Id: | e234e7c8-5325-4a4b
@@ -380,7 +380,7 @@ SUMMARY:09:00 -11:00Elektrodinamika\, P+VCreated at 10. 08. 26 07:57\, La
  ons:Ressel Barbara | Xotta Francesco
 DTSTART;TZID=Europe/Ljubljana:20270119T090000
 DTEND;TZID=Europe/Ljubljana:20270119T110000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:fa49791ea7183b66f0cd048b@urnik.ung.si
 DESCRIPTION:09:00 -11:00 | Elektrodinamika\, P+V | Predavanja + Vaje | El
  ektrodinamika | #ffff00 | Rapla Id: | e8b8b582-ddd0-4890-acc2-52ab8249195c
@@ -396,7 +396,7 @@ SUMMARY:09:30 -13:30Matematična fizika II\, P+VCreated at 15. 05. 26 09:
   P3\, AJDPersons:Vorobyev Sergey | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270120T093000
 DTEND;TZID=Europe/Ljubljana:20270120T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:1efc6f4845a05b354f5138a9@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Matematična fizika II\, P+V | Predavanja + Va
  je | Matematična fizika II | #ff9900 | Rapla Id: | ef1a4b65-539e-4f07-945
@@ -412,7 +412,7 @@ SUMMARY:13:30 -15:30Fizikalni laboratorij II\, P+VCreated at 15. 05. 26 0
  ik | P3\, AJDPersons:Drinovec Luka | Osama Rokaya
 DTSTART;TZID=Europe/Ljubljana:20270120T133000
 DTEND;TZID=Europe/Ljubljana:20270120T153000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:b70c08d276d8a3d799751c25@urnik.ung.si
 DESCRIPTION:13:30 -15:30 | Fizikalni laboratorij II\, P+V | Predavanja + 
  Vaje | Fizikalni laboratorij II | #cc00cc | Rapla Id: | e254ce5d-5728-46bf
@@ -428,7 +428,7 @@ SUMMARY:08:00 -09:00Konec (zadnji dan zimskega semestra)Created at 13. 05
  2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270122T080000
 DTEND;TZID=Europe/Ljubljana:20270122T090000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:13f4dcdb90fd6a8e20bdaf2a@urnik.ung.si
 DESCRIPTION:08:00 -09:00 | Konec (zadnji dan zimskega semestra) | Konec (
  zadnji dan zimskega semestra) | #cccccc | Rapla Id: | eed511e1-c0c6-4ded-8
@@ -442,7 +442,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  ources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270216T090000
 DTEND;TZID=Europe/Ljubljana:20270216T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:68cf46f4e51c50aaa7edb8ee@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -456,7 +456,7 @@ SUMMARY:10:00 -13:00Računalniško zajemanje podatkov\, P+VCreated at 15.
  ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270216T100000
 DTEND;TZID=Europe/Ljubljana:20270216T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:658bd85640f202c73a17826c@urnik.ung.si
 DESCRIPTION:10:00 -13:00 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -472,7 +472,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270218T093000
 DTEND;TZID=Europe/Ljubljana:20270218T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:194eb6b488ae90d65dbb315f@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -488,7 +488,7 @@ SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
  ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270223T093000
 DTEND;TZID=Europe/Ljubljana:20270223T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:50e6b63dd02a2a6a969f08db@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -504,7 +504,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270225T093000
 DTEND;TZID=Europe/Ljubljana:20270225T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:a9bba9afd55bd93785fca611@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -520,7 +520,7 @@ SUMMARY:13:00 -16:00Splošna in anorganska kemija\, P+VCreated at 15. 05.
  1 - 2. letnik | P3\, AJDPersons:Mavrič Andraž
 DTSTART;TZID=Europe/Ljubljana:20270225T130000
 DTEND;TZID=Europe/Ljubljana:20270225T160000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:cf011b3f7204150dc1dd3b88@urnik.ung.si
 DESCRIPTION:13:00 -16:00 | Splošna in anorganska kemija\, P+V | Predavan
  ja + Vaje | Splošna in anorganska kemija | #00ffff | Rapla Id: | ec896d3e
@@ -535,7 +535,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  urces:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270302T090000
 DTEND;TZID=Europe/Ljubljana:20270302T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:512c1116127c054d7aa6f7ce@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -549,7 +549,7 @@ SUMMARY:10:00 -13:00Računalniško zajemanje podatkov\, P+VCreated at 15.
  es:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270302T100000
 DTEND;TZID=Europe/Ljubljana:20270302T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:eb549f5203e529f4b78a4292@urnik.ung.si
 DESCRIPTION:10:00 -13:00 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -565,7 +565,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  sons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270304T093000
 DTEND;TZID=Europe/Ljubljana:20270304T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:b4ce36e4cdfeb627b1121ffc@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -581,7 +581,7 @@ SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
  es:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270309T093000
 DTEND;TZID=Europe/Ljubljana:20270309T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:0f0d4dd2bd7653d57daf3b7b@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -597,7 +597,7 @@ SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
  P3\, AJDPersons:Danghyan Mark
 DTSTART;TZID=Europe/Ljubljana:20270310T093000
 DTEND;TZID=Europe/Ljubljana:20270310T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:213cfaf447fd570b100b58ae@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
  ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
@@ -613,7 +613,7 @@ SUMMARY:13:00 -17:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270310T130000
 DTEND;TZID=Europe/Ljubljana:20270310T170000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:93578997a8b5d242df3ef548@urnik.ung.si
 DESCRIPTION:13:00 -17:00 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -629,7 +629,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270311T093000
 DTEND;TZID=Europe/Ljubljana:20270311T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:2e3c737ea476cbddc2ac4ec1@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -644,7 +644,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  ources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270316T090000
 DTEND;TZID=Europe/Ljubljana:20270316T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:614ac8cb8a3e88dfc9f06cf1@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -658,7 +658,7 @@ SUMMARY:10:00 -13:00Računalniško zajemanje podatkov\, P+VCreated at 15.
  ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270316T100000
 DTEND;TZID=Europe/Ljubljana:20270316T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:a12dc4cbb030d4c39af9d46e@urnik.ung.si
 DESCRIPTION:10:00 -13:00 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -674,7 +674,7 @@ SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
  P3\, AJDPersons:Danghyan Mark
 DTSTART;TZID=Europe/Ljubljana:20270317T093000
 DTEND;TZID=Europe/Ljubljana:20270317T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:b71ea3a8d5e3fcf6ab4e0cf0@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
  ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
@@ -689,7 +689,7 @@ SUMMARY:13:00 -14:00OKROGLA MIZACreated at 17. 11. 26 10:25\, Last change
  y:marjanaResources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270317T130000
 DTEND;TZID=Europe/Ljubljana:20270317T140000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:dbf5547073f32fe1d3db18b2@urnik.ung.si
 DESCRIPTION:13:00 -14:00 | OKROGLA MIZA | OKROGLA MIZA | #ff0099 | Rapla 
  Id: | e5d5752b-b64d-43fc-9487-3923a024b0b3 | Reserved by: | marjana | Reso
@@ -703,7 +703,7 @@ SUMMARY:14:00 -18:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270317T140000
 DTEND;TZID=Europe/Ljubljana:20270317T180000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:c1ea5c85c96a97ef477f1aa2@urnik.ung.si
 DESCRIPTION:14:00 -18:00 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -719,7 +719,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270318T093000
 DTEND;TZID=Europe/Ljubljana:20270318T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:012a9bf6dce44a42f2d61450@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -735,7 +735,7 @@ SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
  ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270323T093000
 DTEND;TZID=Europe/Ljubljana:20270323T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:f5c12d81fcbce137a217ae13@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -751,7 +751,7 @@ SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
  P3\, AJDPersons:Danghyan Mark
 DTSTART;TZID=Europe/Ljubljana:20270324T093000
 DTEND;TZID=Europe/Ljubljana:20270324T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:b9dac92a4dfe54d7638f6793@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
  ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
@@ -767,7 +767,7 @@ SUMMARY:13:00 -17:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270324T130000
 DTEND;TZID=Europe/Ljubljana:20270324T170000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:44492e39b8e2351fd8448594@urnik.ung.si
 DESCRIPTION:13:00 -17:00 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -783,7 +783,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270325T093000
 DTEND;TZID=Europe/Ljubljana:20270325T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:62030ea9b40bda7c86d14d57@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -799,7 +799,7 @@ SUMMARY:13:00 -15:00Splošna in anorganska kemija\, P+VCreated at 15. 05.
  1 - 2. letnik | P3\, AJDPersons:Mavrič Andraž
 DTSTART;TZID=Europe/Ljubljana:20270325T130000
 DTEND;TZID=Europe/Ljubljana:20270325T150000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:3d62c93b6ceed5ab2949d7db@urnik.ung.si
 DESCRIPTION:13:00 -15:00 | Splošna in anorganska kemija\, P+V | Predavan
  ja + Vaje | Splošna in anorganska kemija | #00ffff | Rapla Id: | ec896d3e
@@ -814,7 +814,7 @@ SUMMARY:08:00 -20:00PRAZNIKCreated at 17. 08. 26 09:05\, Last changed 17.
  esources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270329T080000
 DTEND;TZID=Europe/Ljubljana:20270329T200000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:92ed69af0205fcdec9387dbd@urnik.ung.si
 DESCRIPTION:08:00 -20:00 | PRAZNIK | PRAZNIK | #cccccc | Rapla Id: | edb8
  2b9f-e2a0-4748-9367-90a1bcca4873 | Reserved by: | marjana | Resources: | F
@@ -828,7 +828,7 @@ SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
  ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270330T093000
 DTEND;TZID=Europe/Ljubljana:20270330T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:949c52f5edd1b28af3782246@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -844,7 +844,7 @@ SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
  P3\, AJDPersons:Danghyan Mark
 DTSTART;TZID=Europe/Ljubljana:20270331T093000
 DTEND;TZID=Europe/Ljubljana:20270331T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:b7615b098835b282af915ac2@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
  ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
@@ -860,7 +860,7 @@ SUMMARY:13:00 -17:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270331T130000
 DTEND;TZID=Europe/Ljubljana:20270331T170000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:28cb42d68fb53aa8d9502ea0@urnik.ung.si
 DESCRIPTION:13:00 -17:00 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -876,7 +876,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  sons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270401T093000
 DTEND;TZID=Europe/Ljubljana:20270401T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:eebd92ca65e13bc1f764ae78@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -892,7 +892,7 @@ SUMMARY:13:00 -17:00Kvantna mehanika\, P+VCreated at 15. 05. 26 10:31\, L
  ons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270405T130000
 DTEND;TZID=Europe/Ljubljana:20270405T170000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:bdea9ef5d57f223d1b9a239d@urnik.ung.si
 DESCRIPTION:13:00 -17:00 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e8d30c4a-beb8-4123-98cb-01ba40fb74
@@ -908,7 +908,7 @@ SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
  es:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270406T093000
 DTEND;TZID=Europe/Ljubljana:20270406T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:ca68c713a92bbe54ea893091@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -924,7 +924,7 @@ SUMMARY:09:30 -12:30Splošna in anorganska kemija\, VCreated at 17. 08. 2
  3\, AJDPersons:Danghyan Mark
 DTSTART;TZID=Europe/Ljubljana:20270407T093000
 DTEND;TZID=Europe/Ljubljana:20270407T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:8e7f9bf098a4c5f09cee6261@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Splošna in anorganska kemija\, V | Vaje | Spl
  ošna in anorganska kemija | #00cccc | Rapla Id: | ea76baa6-91d6-4e57-ab69
@@ -940,7 +940,7 @@ SUMMARY:13:00 -17:00Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  tnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270407T130000
 DTEND;TZID=Europe/Ljubljana:20270407T170000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:56c991a698623d5ef4ff7e4b@urnik.ung.si
 DESCRIPTION:13:00 -17:00 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -956,7 +956,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  sons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270408T093000
 DTEND;TZID=Europe/Ljubljana:20270408T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:0874d9aaec19af9b875f0829@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -972,7 +972,7 @@ SUMMARY:13:00 -17:00Kvantna mehanika\, P+VCreated at 15. 05. 26 10:31\, L
  sons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270412T130000
 DTEND;TZID=Europe/Ljubljana:20270412T170000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:877ffd10b8271c83168dd406@urnik.ung.si
 DESCRIPTION:13:00 -17:00 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e8d30c4a-beb8-4123-98cb-01ba40fb74
@@ -987,7 +987,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  ources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270413T090000
 DTEND;TZID=Europe/Ljubljana:20270413T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:605e6e1a9b9553614b0a62ab@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -1001,7 +1001,7 @@ SUMMARY:10:00 -13:00Računalniško zajemanje podatkov\, P+VCreated at 15.
  ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270413T100000
 DTEND;TZID=Europe/Ljubljana:20270413T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:02609d1236e3d7aa56af49b6@urnik.ung.si
 DESCRIPTION:10:00 -13:00 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -1017,7 +1017,7 @@ SUMMARY:13:00 -16:00Astrofikza zvezd I\, P+VCreated at 15. 05. 26 10:31\,
  DPersons:Jankovič Taj | Erin
 DTSTART;TZID=Europe/Ljubljana:20270413T130000
 DTEND;TZID=Europe/Ljubljana:20270413T160000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:4f84ff18ffea8e4449311d55@urnik.ung.si
 DESCRIPTION:13:00 -16:00 | Astrofikza zvezd I\, P+V | Predavanja + Vaje |
   Astrofikza zvezd I | #ffff00 | Rapla Id: | ee2a121e-0eb9-44d4-b1af-916bc2
@@ -1033,7 +1033,7 @@ SUMMARY:16:00 -18:00Splošna in anorganska kemija - Vaje\, VCreated at 17
  tski laboratorij\, VIP | FAF1 - 2. letnikPersons:Živalj Edin
 DTSTART;TZID=Europe/Ljubljana:20270413T160000
 DTEND;TZID=Europe/Ljubljana:20270413T180000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:af160ebb96dcfd66f6ed38b0@urnik.ung.si
 DESCRIPTION:16:00 -18:00 | Splošna in anorganska kemija - Vaje\, V | Vaj
  e | Splošna in anorganska kemija - Vaje | #00ffff | Rapla Id: | e4e757a3-
@@ -1049,7 +1049,7 @@ SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270414T093000
 DTEND;TZID=Europe/Ljubljana:20270414T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:08d5d800c2814a064eb42581@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -1065,7 +1065,7 @@ SUMMARY:16:00 -18:00Splošna in anorganska kemija - Vaje\, VCreated at 17
  tski laboratorij\, VIP | FAF1 - 2. letnikPersons:Živalj Edin
 DTSTART;TZID=Europe/Ljubljana:20270414T160000
 DTEND;TZID=Europe/Ljubljana:20270414T180000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:a6e413d3da9f274fcea3f820@urnik.ung.si
 DESCRIPTION:16:00 -18:00 | Splošna in anorganska kemija - Vaje\, V | Vaj
  e | Splošna in anorganska kemija - Vaje | #00ffff | Rapla Id: | e1f4967a-
@@ -1081,7 +1081,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270415T093000
 DTEND;TZID=Europe/Ljubljana:20270415T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:c55de39084e699c7ef8a4b8a@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -1097,7 +1097,7 @@ SUMMARY:13:00 -17:00Kvantna mehanika\, P+VCreated at 15. 05. 26 10:31\, L
  sons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270419T130000
 DTEND;TZID=Europe/Ljubljana:20270419T170000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:b6b79f6e4ed12edd4c9cac61@urnik.ung.si
 DESCRIPTION:13:00 -17:00 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e8d30c4a-beb8-4123-98cb-01ba40fb74
@@ -1113,7 +1113,7 @@ SUMMARY:09:30 -12:30Računalniško zajemanje podatkov\, P+VCreated at 15.
  ces:FAF1 - 2. letnik | P3\, AJDPersons:Filipčič Andrej | Chahed Firas
 DTSTART;TZID=Europe/Ljubljana:20270420T093000
 DTEND;TZID=Europe/Ljubljana:20270420T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:c131bdb9ac1f31ee0ff53118@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Računalniško zajemanje podatkov\, P+V | Pred
  avanja + Vaje | Računalniško zajemanje podatkov | #ffcccc | Rapla Id: | 
@@ -1129,7 +1129,7 @@ SUMMARY:16:00 -19:00Splošna in anorganska kemija - Vaje\, VCreated at 17
  tski laboratorij\, VIP | FAF1 - 2. letnikPersons:Živalj Edin
 DTSTART;TZID=Europe/Ljubljana:20270420T160000
 DTEND;TZID=Europe/Ljubljana:20270420T190000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:5c4cd04ef8314c43c15ac42a@urnik.ung.si
 DESCRIPTION:16:00 -19:00 | Splošna in anorganska kemija - Vaje\, V | Vaj
  e | Splošna in anorganska kemija - Vaje | #00ffff | Rapla Id: | e9b1b2ae-
@@ -1145,7 +1145,7 @@ SUMMARY:16:00 -18:00Splošna in anorganska kemija - Vaje\, VCreated at 17
  tski laboratorij\, VIP | FAF1 - 2. letnikPersons:Živalj Edin
 DTSTART;TZID=Europe/Ljubljana:20270421T160000
 DTEND;TZID=Europe/Ljubljana:20270421T180000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:91a5f57c7d0fadf2219c7349@urnik.ung.si
 DESCRIPTION:16:00 -18:00 | Splošna in anorganska kemija - Vaje\, V | Vaj
  e | Splošna in anorganska kemija - Vaje | #00ffff | Rapla Id: | e79b078c-
@@ -1161,7 +1161,7 @@ SUMMARY:09:30 -12:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270422T093000
 DTEND;TZID=Europe/Ljubljana:20270422T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:470a575d3b08b6a23c01e27e@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -1176,7 +1176,7 @@ SUMMARY:08:00 -20:00PRAZNIKCreated at 17. 08. 26 09:17\, Last changed 17.
  esources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270427T080000
 DTEND;TZID=Europe/Ljubljana:20270427T200000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:4f1ea5011d781ae6beb69296@urnik.ung.si
 DESCRIPTION:08:00 -20:00 | PRAZNIK | PRAZNIK | #cccccc | Rapla Id: | e669
  c1bc-b357-4a7e-9158-cc0e4482ef1b | Reserved by: | marjana | Resources: | F
@@ -1189,7 +1189,7 @@ SUMMARY:08:00 -20:00NI PEDAGOŠKIH AKTIVNOSTICreated at 17. 08. 26 09:28
  8d0f-6543b9b31c86Reserved by:marjanaResources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270428T080000
 DTEND;TZID=Europe/Ljubljana:20270428T200000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:d2608a2a80062b17a0629b30@urnik.ung.si
 DESCRIPTION:08:00 -20:00 | NI PEDAGOŠKIH AKTIVNOSTI | NI PEDAGOŠKIH AKT
  IVNOSTI | #cccccc | Rapla Id: | e9b4bec0-d67b-42e3-8d0f-6543b9b31c86 | Res
@@ -1202,7 +1202,7 @@ SUMMARY:08:00 -20:00NI PEDAGOŠKIH AKTIVNOSTICreated at 17. 08. 26 09:28
  -8d0f-6543b9b31c86Reserved by:marjanaResources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270429T080000
 DTEND;TZID=Europe/Ljubljana:20270429T200000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:3604fe47f6d2b07d6285cf64@urnik.ung.si
 DESCRIPTION:08:00 -20:00 | NI PEDAGOŠKIH AKTIVNOSTI | NI PEDAGOŠKIH AKT
  IVNOSTI | #cccccc | Rapla Id: | e9b4bec0-d67b-42e3-8d0f-6543b9b31c86 | Res
@@ -1215,7 +1215,7 @@ SUMMARY:08:00 -20:00NI PEDAGOŠKIH AKTIVNOSTICreated at 17. 08. 26 09:28
  8d0f-6543b9b31c86Reserved by:marjanaResources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270430T080000
 DTEND;TZID=Europe/Ljubljana:20270430T200000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:52bebfd6013176546aa46851@urnik.ung.si
 DESCRIPTION:08:00 -20:00 | NI PEDAGOŠKIH AKTIVNOSTI | NI PEDAGOŠKIH AKT
  IVNOSTI | #cccccc | Rapla Id: | e9b4bec0-d67b-42e3-8d0f-6543b9b31c86 | Res
@@ -1229,7 +1229,7 @@ SUMMARY:09:30 -13:30Statistična mehanika\, P+VCreated at 15. 05. 26 10:4
  \, AJDPersons:Badasyan Artem | Tkachuk Vadym
 DTSTART;TZID=Europe/Ljubljana:20270503T093000
 DTEND;TZID=Europe/Ljubljana:20270503T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:cf3a2f1701279c35ab0610a2@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Statistična mehanika\, P+V | Predavanja + Vaj
  e | Statistična mehanika | #ff99ff | Rapla Id: | e26351c4-c12b-4a2f-8e6f-
@@ -1245,7 +1245,7 @@ SUMMARY:13:30 -16:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:31\, L
  ons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270503T133000
 DTEND;TZID=Europe/Ljubljana:20270503T163000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:6342fc1fb7535f73b08477ce@urnik.ung.si
 DESCRIPTION:13:30 -16:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e8d30c4a-beb8-4123-98cb-01ba40fb74
@@ -1261,7 +1261,7 @@ SUMMARY:09:30 -13:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 15:
  P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
 DTSTART;TZID=Europe/Ljubljana:20270504T093000
 DTEND;TZID=Europe/Ljubljana:20270504T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:e14e2c786f999a4dfcca4b49@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Astronomska opazovanja\, P+V | Predavanja + Va
  je | Astronomska opazovanja | #ccccff | Rapla Id: | e887ffcf-fca2-491a-aa2
@@ -1277,7 +1277,7 @@ SUMMARY:13:30 -16:30Moderne metode umetne inteligence\, P+VCreated at 15.
  es:FAF1 - 2. letnik | P3\, AJDPersons:Bhattacharyya Saptashwa
 DTSTART;TZID=Europe/Ljubljana:20270504T133000
 DTEND;TZID=Europe/Ljubljana:20270504T163000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:242811c7205e55fdc424d0e2@urnik.ung.si
 DESCRIPTION:13:30 -16:30 | Moderne metode umetne inteligence\, P+V | Pred
  avanja + Vaje | Moderne metode umetne inteligence | #990099 | Rapla Id: | 
@@ -1293,7 +1293,7 @@ SUMMARY:13:30 -16:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
  \, AJDPersons:Badasyan Artem | Tkachuk Vadym
 DTSTART;TZID=Europe/Ljubljana:20270505T133000
 DTEND;TZID=Europe/Ljubljana:20270505T163000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:f7f65757181c77fc60eaec45@urnik.ung.si
 DESCRIPTION:13:30 -16:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
  e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
@@ -1309,7 +1309,7 @@ SUMMARY:09:30 -13:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  sons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270506T093000
 DTEND;TZID=Europe/Ljubljana:20270506T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:006fcc2c6997fbf04f4aee59@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -1325,7 +1325,7 @@ SUMMARY:13:30 -16:30Moderne metode umetne inteligence\, P+VCreated at 15.
  ces:FAF1 - 2. letnik | P3\, AJDPersons:Bhattacharyya Saptashwa
 DTSTART;TZID=Europe/Ljubljana:20270506T133000
 DTEND;TZID=Europe/Ljubljana:20270506T163000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:a95ab19d55432e11b03030a2@urnik.ung.si
 DESCRIPTION:13:30 -16:30 | Moderne metode umetne inteligence\, P+V | Pred
  avanja + Vaje | Moderne metode umetne inteligence | #990099 | Rapla Id: | 
@@ -1341,7 +1341,7 @@ SUMMARY:09:30 -13:30Statistična mehanika\, P+VCreated at 15. 05. 26 10:3
  \, AJDPersons:Badasyan Artem | Tkachuk Vadym
 DTSTART;TZID=Europe/Ljubljana:20270507T093000
 DTEND;TZID=Europe/Ljubljana:20270507T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:70a1d9b6c2db71b719ddadc4@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Statistična mehanika\, P+V | Predavanja + Vaj
  e | Statistična mehanika | #ff99ff | Rapla Id: | e3f17256-5e1e-4eeb-8140-
@@ -1356,7 +1356,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  ources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270511T090000
 DTEND;TZID=Europe/Ljubljana:20270511T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:1f7ea32b72a70f1725d5e83b@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -1370,7 +1370,7 @@ SUMMARY:10:00 -13:00Astronomska opazovanja\, P+VCreated at 15. 05. 26 14:
   P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
 DTSTART;TZID=Europe/Ljubljana:20270511T100000
 DTEND;TZID=Europe/Ljubljana:20270511T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:3c1c905617c7443861e85345@urnik.ung.si
 DESCRIPTION:10:00 -13:00 | Astronomska opazovanja\, P+V | Predavanja + Va
  je | Astronomska opazovanja | #ccccff | Rapla Id: | ee803ce9-acb0-4a24-b0c
@@ -1386,7 +1386,7 @@ SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270512T093000
 DTEND;TZID=Europe/Ljubljana:20270512T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:42cd16e8f4cb591884f1bae9@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -1402,7 +1402,7 @@ SUMMARY:13:30 -16:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
  3\, AJDPersons:Badasyan Artem | Tkachuk Vadym
 DTSTART;TZID=Europe/Ljubljana:20270512T133000
 DTEND;TZID=Europe/Ljubljana:20270512T163000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:e1ef63983042e5beb4396088@urnik.ung.si
 DESCRIPTION:13:30 -16:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
  e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
@@ -1418,7 +1418,7 @@ SUMMARY:09:30 -13:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270513T093000
 DTEND;TZID=Europe/Ljubljana:20270513T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:bd8049ca60a981acdf8aca27@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -1434,7 +1434,7 @@ SUMMARY:09:30 -13:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 13:
   P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
 DTSTART;TZID=Europe/Ljubljana:20270518T093000
 DTEND;TZID=Europe/Ljubljana:20270518T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:1ac395cd5bd9d9444284f184@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Astronomska opazovanja\, P+V | Predavanja + Va
  je | Astronomska opazovanja | #ccccff | Rapla Id: | efb25f5f-4054-46f5-8f2
@@ -1450,7 +1450,7 @@ SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270519T093000
 DTEND;TZID=Europe/Ljubljana:20270519T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:123fcd48cc5d241a0eb941b6@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -1466,7 +1466,7 @@ SUMMARY:13:30 -16:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
  3\, AJDPersons:Badasyan Artem | Tkachuk Vadym
 DTSTART;TZID=Europe/Ljubljana:20270519T133000
 DTEND;TZID=Europe/Ljubljana:20270519T163000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:a70fa5748c65102f7086e1d4@urnik.ung.si
 DESCRIPTION:13:30 -16:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
  e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
@@ -1482,7 +1482,7 @@ SUMMARY:09:30 -13:30Kvantna mehanika\, P+VCreated at 15. 05. 26 10:30\, L
  rsons:de Ninno Giovanni | Pagani Carlo
 DTSTART;TZID=Europe/Ljubljana:20270520T093000
 DTEND;TZID=Europe/Ljubljana:20270520T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:9112dd81b13cd8476957f491@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Kvantna mehanika\, P+V | Predavanja + Vaje | K
  vantna mehanika | #996600 | Rapla Id: | e4f12ec2-5e69-4333-95e3-3e69e0d2aa
@@ -1497,7 +1497,7 @@ SUMMARY:09:00 -10:00ZAJTRKCreated at 12. 05. 26 10:32\, Last changed 12.
  ources:FAF1 - 2. letnik
 DTSTART;TZID=Europe/Ljubljana:20270525T090000
 DTEND;TZID=Europe/Ljubljana:20270525T100000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:8c7291b8374fca2aec284c52@urnik.ung.si
 DESCRIPTION:09:00 -10:00 | ZAJTRK | ZAJTRK | #ff3333 | Rapla Id: | ecb0f8
  d5-3be7-4446-9091-cd63c0a81e06 | Reserved by: | marjana | Resources: | FAF
@@ -1511,7 +1511,7 @@ SUMMARY:10:00 -13:00Astronomska opazovanja\, P+VCreated at 15. 05. 26 14:
   P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
 DTSTART;TZID=Europe/Ljubljana:20270525T100000
 DTEND;TZID=Europe/Ljubljana:20270525T130000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:d3e8f3c9169baa5d5e2dab59@urnik.ung.si
 DESCRIPTION:10:00 -13:00 | Astronomska opazovanja\, P+V | Predavanja + Va
  je | Astronomska opazovanja | #ccccff | Rapla Id: | ee803ce9-acb0-4a24-b0c
@@ -1527,7 +1527,7 @@ SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  etnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270526T093000
 DTEND;TZID=Europe/Ljubljana:20270526T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:992208a910e129a6875e0ee8@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -1543,7 +1543,7 @@ SUMMARY:13:30 -16:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
  3\, AJDPersons:Badasyan Artem | Tkachuk Vadym
 DTSTART;TZID=Europe/Ljubljana:20270526T133000
 DTEND;TZID=Europe/Ljubljana:20270526T163000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:ccbf32c53acd7450fd5b5148@urnik.ung.si
 DESCRIPTION:13:30 -16:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
  e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
@@ -1559,7 +1559,7 @@ SUMMARY:09:30 -12:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 14:
  | P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
 DTSTART;TZID=Europe/Ljubljana:20270527T093000
 DTEND;TZID=Europe/Ljubljana:20270527T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:b1fc1723ffb376524707368e@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Astronomska opazovanja\, P+V | Predavanja + Va
  je | Astronomska opazovanja | #ccccff | Rapla Id: | ef18003b-12dc-4be7-88a
@@ -1575,7 +1575,7 @@ SUMMARY:09:30 -13:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 13:
  P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
 DTSTART;TZID=Europe/Ljubljana:20270601T093000
 DTEND;TZID=Europe/Ljubljana:20270601T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:653df051d40611d3b149cc0c@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Astronomska opazovanja\, P+V | Predavanja + Va
  je | Astronomska opazovanja | #ccccff | Rapla Id: | efb25f5f-4054-46f5-8f2
@@ -1591,7 +1591,7 @@ SUMMARY:09:30 -13:30Fizikalni laboratorij III\, P+VCreated at 15. 05. 26
  tnik | P3\, AJDPersons:Pastukhova Nadiia | Verma Shiv
 DTSTART;TZID=Europe/Ljubljana:20270602T093000
 DTEND;TZID=Europe/Ljubljana:20270602T133000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:58265d9aaf0504ec21fcdf07@urnik.ung.si
 DESCRIPTION:09:30 -13:30 | Fizikalni laboratorij III\, P+V | Predavanja +
   Vaje | Fizikalni laboratorij III | #ccffcc | Rapla Id: | e56f2595-555f-4e
@@ -1607,7 +1607,7 @@ SUMMARY:13:30 -17:30Statisitčna mehanika\, P+VCreated at 15. 05. 26 10:3
  \, AJDPersons:Badasyan Artem | Tkachuk Vadym
 DTSTART;TZID=Europe/Ljubljana:20270602T133000
 DTEND;TZID=Europe/Ljubljana:20270602T173000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:4de91b92dc1177e5c3ec621d@urnik.ung.si
 DESCRIPTION:13:30 -17:30 | Statisitčna mehanika\, P+V | Predavanja + Vaj
  e | Statisitčna mehanika | #ff99ff | Rapla Id: | ed9e5be5-008f-45ca-a622-
@@ -1623,7 +1623,7 @@ SUMMARY:09:30 -12:30Astronomska opazovanja\, P+VCreated at 15. 05. 26 14:
   P3\, AJDPersons:Petrushevska Tanja | Kolar Darko
 DTSTART;TZID=Europe/Ljubljana:20270603T093000
 DTEND;TZID=Europe/Ljubljana:20270603T123000
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261211T001549Z
 UID:d1cc5543bd32600731ab44fd@urnik.ung.si
 DESCRIPTION:09:30 -12:30 | Astronomska opazovanja\, P+V | Predavanja + Va
  je | Astronomska opazovanja | #ccccff | Rapla Id: | ef18003b-12dc-4be7-88a
